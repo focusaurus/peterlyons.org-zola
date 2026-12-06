@@ -14,4 +14,4 @@ I am still waiting for my main bench dog clamps to arrive, so I can't comment ye
 
 I did 2 coats of brush-on poly for the worktop and printed some little shoes for the leg posts out of TPU that might help with wood-on-concrete issues as well as maybe add a bit more traction.
 
-{{ plopalbum(path="album.pa.json") }} 
+{{ <plopalbum path="album.pa.json" /> }} 

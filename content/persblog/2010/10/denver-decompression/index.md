@@ -7,4 +7,4 @@ Last night Michale and I had fun getting dressed up and going dancing at the Den
 
 ![Costumes for Denver Decompression](https://peterlyons-org.s3.amazonaws.com/photos/fall_2010/044_decompression.jpg)
 
-{{ plopalbum(path="index-72157688959300833.pa.json") }}.
+{{ <plopalbum path="index-72157688959300833.pa.json" /> }}.

@@ -21,7 +21,7 @@ Next stop was [Bossa Nova](http://www.barflymag.com/bar/bossa-nova.html) to get 
 
 Then we headed back for the March Fourth show.  March Fourth is basically part marching band, part side show, part burlesque.  At this show there was no marching as they were on stage, but they had dancers and stiltwalkers running around and hula hooping and so forth.
 
-{{ youtube(id="0jsHz4yWknY") }}
+{{ <youtube id="0jsHz4yWknY" /> }}
 
 ![March Fourth](https://peterlyons-org.s3.amazonaws.com/photos/portland_2008_part_1/060_march_fourth.jpg)
 
@@ -39,4 +39,4 @@ Sunday we met Wyatt for vegan brunch.  I was defeated by a stack of three corn 
 
 Then I wanted to make sure my drive back to Bend was mostly in daylight, so we biked back to Bernie's and I hit the road.  I'm looking forward to another visit at the end of the month.
 
-Rest of the {{ plopalbum(path="index-72157702638646692.pa.json") }}.
+Rest of the {{ <plopalbum path="index-72157702638646692.pa.json" /> }}.

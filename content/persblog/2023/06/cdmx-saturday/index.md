@@ -24,4 +24,4 @@ T-Mobile gives me enough international mobile data for this trip to be fine. The
 
 Photos from the whole trip:
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

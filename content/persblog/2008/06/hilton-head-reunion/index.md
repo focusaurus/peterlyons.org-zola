@@ -7,4 +7,4 @@ Next stop was a week long family reunion vacation on lovely [Hilton Head Island,
 
 ![](https://peterlyons-org.s3.amazonaws.com/photos/hilton_head_2008/043_hilton_head_tennis.jpg)
 
-{{ plopalbum(path="index-72157706023409284.pa.json") }}
+{{ <plopalbum path="index-72157706023409284.pa.json" /> }}

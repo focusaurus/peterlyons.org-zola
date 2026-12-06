@@ -14,4 +14,4 @@ Later we ended up watching the NBA finals at an Irish Pub and then hanging at a 
 
 Photos from the whole trip:
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

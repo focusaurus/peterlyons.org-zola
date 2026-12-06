@@ -17,6 +17,6 @@ So I made a [google map](http://maps.google.com/maps/ms?f=d&ie=UTF8&hl=en&msa=0&
 
 Here's a silly video that might give you a sense of it:
 
-{{ youtube(id="T4NKHQs1318") }}
+{{ <youtube id="T4NKHQs1318" /> }}
 
 After the kayaking I went to one of the few swimming beaches and took a nap then a brief swim, then headed home to Flagstaff.

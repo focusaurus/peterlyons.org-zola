@@ -7,4 +7,4 @@ Sunday I went rock climbing outdoors for the first time ever! On a real mountain
 
 ![The Plotinus Wall](https://peterlyons-org.s3.amazonaws.com/photos/winter_2008/093_climb_plotinus_wall.jpg)
 
-A few {{ plopalbum(path="index-72157675784181537.pa.json") }}
+A few {{ <plopalbum path="index-72157675784181537.pa.json" /> }}

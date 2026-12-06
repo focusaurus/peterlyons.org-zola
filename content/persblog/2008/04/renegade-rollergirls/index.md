@@ -21,4 +21,4 @@ So, during the three 15-minute periods, the action is called over the loudspeake
 
 ![Renegade Rollergirls!](https://peterlyons-org.s3.amazonaws.com/photos/bend_2008_part_1/085_rollergirls_shutter.jpg)
 
-{{ youtube(id="VNJZwl4fWYQ") }}
+{{ <youtube id="VNJZwl4fWYQ" /> }}

@@ -7,8 +7,8 @@ OK folks, it's just about time to pack up camp and move on. I've mostly gotten i
 
 Tomorrow night I'm headed to another Boise Philharmonic concert, and then Saturday morning I drive to Bend, Oregon for phase six!
 
-The {{ plopalbum(path="index-72157706023640134.pa.json") }}.
+The {{ <plopalbum path="index-72157706023640134.pa.json" /> }}.
 
 Here's my favorite bouldering route at the local rock gym. Gratuitous pull-ups included at no extra charge.
 
-{{ youtube(id="kNBU7YSvNxQ") }}
+{{ <youtube id="kNBU7YSvNxQ" /> }}

@@ -8,4 +8,4 @@ Wednesday morning I set up shop at a coffee shop called Blend Station before hea
 
 ## Photos (whole trip)
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

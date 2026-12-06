@@ -5,7 +5,7 @@ date = 2012-06-14T01:49:53.544Z
 +++
 We did it! We put on a goddamn Circus at [Apogaea](http://apogaea.com/). Rewinding to the week before, I was planning to go to Crested Butte for a mountain biking trip, but the organizers canceled it at the last minute, after I had already bought food and packed the car. I was irked but ultimately I knew it was a good thing so I would have time for more Apogaea packing and Gypsy Wranglers work. I ended up biking Sourdough Trail with Lewbacca early Sunday morning.
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-06-12-016ZH8C65037YN6CZY5ZHQ5KTS.2048.jpg" caption="Brainard Lake with Lewis") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-06-12-016ZH8C65037YN6CZY5ZHQ5KTS.2048.jpg" caption="Brainard Lake with Lewis" /> }}
 
 We rode from the Sourdough trail head up to Brainard lake. We left Boulder at 8 AM and had the trail pretty much to ourselves. It's a lot of uphill slogging but I faired noticeably better than I did last year. It was nice to snack and look at Brainard Lake before starting the mostly-downhill descent. Lew's bike computer says he hit about 35 MPH on the road leading away from the lake.
 
@@ -49,7 +49,7 @@ Saturday afternoon Andrea and I wondered up to Banana Republika for a great part
 
 Early in the evening Jasmine, Andrea, and I headed over to the Sound Puddle with instruments in tow. We found a bunch of other CoiL performers there as well. We played a bunch of tunes and enjoyed the great vibe in there and the LED light show. There were a bunch of really great moments. These are the moments that bring me to these events. They are such a great contrast to the frenzy of the dancing/drinking/drugging/partying scene, but they are just as much a part of what these festivals are about. There are several other videos in addition to the one below if you want to check them out.
 
-{{ youtube(id="K27MA8v91D4") }}
+{{ <youtube id="K27MA8v91D4" /> }}
 
 After a while in the Sound Puddle I think Andrea and I went to look at stars for a while before returning to the Gypsy Wagon.
 
@@ -57,4 +57,4 @@ Sunday was pretty much all packing up from the get-go. We got the van loaded up 
 
 Here are my photos. There are just a few. Tons more good ones on Facebook.
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

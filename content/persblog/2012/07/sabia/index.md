@@ -9,13 +9,13 @@ On Saturday the 23rd the Afronauts had a party at Eric's farm. Eric invited a bu
 
 Sunday I went with Logan and Constant up to Evergreen to mountain bike the Three Sisters trail. It was a really fun ride and I enjoyed the trail. It was of course very dusty since we have had no rain this whole summer.
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-06-24-0170F3HXNG97HGF0G4BBBZMPC2.2048.jpg" caption="Three sisters ride with logan and constant") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-06-24-0170F3HXNG97HGF0G4BBBZMPC2.2048.jpg" caption="Three sisters ride with logan and constant" /> }}
 
 After the ride we went into downtown Golden to hit D'Deli for delicious sandwiches. This is Logan's #1 sandwich place in the world, and I have to admit I was impressed. The went went to Golden City Brewery for beers. I walked, and Logan rode his unicycle, balancing his sandwich and soda one in each hand.
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-06-24-0170FACQM0FRRTKY422V856E2G.2048.jpg" caption="D'Deli with logan") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-06-24-0170FACQM0FRRTKY422V856E2G.2048.jpg" caption="D'Deli with logan" /> }}
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-06-24-0170FAJTY048HMP43PAG5Y018M.2048.jpg" caption="After riding Three Sisters Trail, Logan unicycles through Golden to Golden City Brewery") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-06-24-0170FAJTY048HMP43PAG5Y018M.2048.jpg" caption="After riding Three Sisters Trail, Logan unicycles through Golden to Golden City Brewery" /> }}
 
 After that I went to Andrea's as she was hosting the Circus of Illumination celebration cast party BBQ. I helped set up a bit and made some grocery runs. Andrea made Banana Puddin' which was completely delicious and addictive. Most of us were unfamiliar with it, although she says it is very common at BBQ pot lucks in the south. Jasmine made dates stuffed with goat cheese and wrapped in bacon. It was a lot of fun, although there were really only about 8-10 people there and I was expecting more like 25.
 
@@ -23,15 +23,15 @@ Monday Andrea and I worked on juggling before CATS workout where she did acrobal
 
 Friday Jasmine and I went on a hike along Dakota ridge and had a picnic dinner outdoors, which was quite lovely. Saturday I did a bunch of consulting work. I've taken a very small consulting gig sort of as a professional favor and been helping a charity get some open source personal health record management software up and running. It's pretty interesting work for now, but more hours per week working on computers is not really what I need at this point. After that, I really wanted to get outside, so I put together a mountain bike ride with Logan and Lewis up Spring Brook Loop, which was fun. Sunday was another CoiL celebration BBQ, this time up Four Mile Canyon at Gala's house. Here I presented Joe and Jasmine with the antique circus mallets the troupe got for them as tokens of thanks for all of their months of hard work.
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-07-02-01713N9YS0EHM82SREC6MQ3GQX.2048.jpg" caption="Joe and Jasmine try out their antique circus mallets") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-07-02-01713N9YS0EHM82SREC6MQ3GQX.2048.jpg" caption="Joe and Jasmine try out their antique circus mallets" /> }}
 
 This past Monday I did my home high intensity interval training workout. It now includes ballistic clap push-ups, handstand push-ups, and windshield wipers, so it's getting pretty damn tough. I can't go all out for the 20 second intervals on some of these things, which means there's room to get stronger. Tuesday was a good Afronauts rehearsal where I introduced some new group exercises at the beginning, which I think were well received and will continue. We did some long tone exercises and a long rhythm exercise where everyone was playing percussion.
 
 On Independence Day I headed up to Frisco pretty early in the morning and hiked Mount Royal. It was very very steep. At the top I bushwacked around looking for alternate routes down, but after desceding a few hundred feet it was clear there was no viable alternative. I had to traverse a bunch of steep and loose terrain and gradually try to gain elevation to get back to the trail. It took a while and I started to feel some uncertainty about my confidence to trail blaze, but after about 30 minutes I was able to find a place with stable enough soil and low enough slope that I could get back up to the trail that runs along the ridge at the top, and I was back on my way. Then it was off into downtown Frisco to watch March Fourth Marching Band play the Independence Day parade. I met up with Brenda and some of her friends as well. We watched M4 play the parade and then they played one set at the pavillion in the town center. They are still one of my favorite acts to see live.
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-07-04-01718X3RRG7C6W1F7G60WRZ6K2.2048.jpg" caption="Mt Royal Hike") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-07-04-01718X3RRG7C6W1F7G60WRZ6K2.2048.jpg" caption="Mt Royal Hike" /> }}
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-07-04-017199VHK099V2F3AGM0MWS270.2048.jpg" caption="March Fourth") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-07-04-017199VHK099V2F3AGM0MWS270.2048.jpg" caption="March Fourth" /> }}
 
 After the March Fourth set, I took a nap in the car and then attempted to bike along the Frisco Pathway a bit. However, my legs were completely zapped from the steep hike up Mount Royal, so I turned back after just a few miles. I stopped at a Tea counter along main street just before they closed to get a mocha boba black tea, which I think was the most delicious boba tea I have ever had. I wanted the caffeine for the long drive home, as well.
 
@@ -45,4 +45,4 @@ Yesterday and today I basically stayed home and cranked away on my todo list. I 
 
 Today I completed the first deliverable of my consulting project, cleaned the house, had some conversations with members of The Afronauts, and am now headed into the studio to practice my piano part for Sabia. I had a local pianist transcribe the Morelenbaum/Sakamoto arrangement of <a href="http://rd.io/x/QVX_8zdwiWg">Sabia</a>. Jas, Andrea, and I are going to play it. I'm going to attempt to play the piano part. The intro and outro might be too difficult, but most of the tune is comping chords in a simple rhythm that seems like it should be doable. It's a gorgeous tune, and even Jeremy the guy I had transcribe it was saying how beautiful the performance is. I'm looking forward to rehearsing it when Jas comes back from Aspen in two weeks.
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

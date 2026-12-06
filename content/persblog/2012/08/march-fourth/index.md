@@ -3,7 +3,7 @@
 title = "March Fourth"
 date = 2012-08-17T07:11:45.320Z
 +++
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}
 
 Wow, what a fantastic night getting my dance-like-nobody's-watching on with Mandaline, Jasmine, and Lani to March Fourth Marching Band at the Fox. They are definitely my favorite live act. ♥ M4. That is a definite contender for best show of 2012 for me. Brenda, did you make it?
 

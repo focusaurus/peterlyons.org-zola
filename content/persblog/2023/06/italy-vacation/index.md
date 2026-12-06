@@ -38,5 +38,5 @@ Saturday morning we did the 3.5 hour drive back to the Rome airport. We were gla
 
 ## Photos
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}
 

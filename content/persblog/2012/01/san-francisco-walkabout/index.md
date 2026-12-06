@@ -11,10 +11,10 @@ So we met at the Powell St BART station and started out on a long venture. We he
 
 Then we wondered north along Montgomery and up some great stairs here and there, eventually hitting Coit Tower. Then down the [Filbert Steps](http://www.sisterbetty.org/stairways/filbertsteps.htm) listening to parrots squaking. We went out to the Embarcadero and walked all along Fisherman's Warf. We stopped for some seafood lunch and Tess fed some seagulls off her feet.
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-01-23-016M5X7468X3Y0HGQ6J1VT16CV.2048.jpg" caption="Tess feeding birds off her feet") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-01-23-016M5X7468X3Y0HGQ6J1VT16CV.2048.jpg" caption="Tess feeding birds off her feet" /> }}
 
 Then we hit [Ghirardelli Square](http://en.wikipedia.org/wiki/Ghirardelli_Square) briefly and then walked south along Polk St all the way back past Market. We stopped in a bunch of book shops, thrift stores, and [Paxton Gate](http://www.paxtongate.com/) when we switched over to Valencia and headed through the Mission. We had tapas at [Esperpento](http://www.yelp.com/biz/esperpento-san-francisco) and rested a bit after about 5.5 hours of walkabout.
 
 After dinner I walked another long walk to a bar called Bottom of the Hill for a pre-Node-Summit live [NodeUp](http://nodeup.com) podcast and open bar party. I was quickly pretty exhausted so I walked north to SoMa and crashed into bed.
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

@@ -4,15 +4,9 @@
 <head>
   <meta charset="utf-8">
   <title>
-    {% set title = "" %}
-    {%- if page.title is defined -%}
-      {% set title = page.title %}
-    {%- endif -%}
-    {%- if section.title is defined -%}
-      {% set title = section.title %}
-    {%- endif -%}
+    {%- set title = section?.title or page?.title or "" -%}
     {{ title }}
-    {% if not title is containing("Peter Lyons") %}
+    {% if "Peter Lyons" not in title %}
      | Peter Lyons
     {%- endif -%}
   </title>
@@ -30,14 +24,10 @@
   <link rel="author" type="text/plain" href="/humans.txt">
   {% block opengraph -%}
   {# fallback default description #}
-  {% set description = "Pete's Personal Site" %}
-  {% if page.description is defined and page.description -%}{% set description = page.description %}{%- endif -%}
-  {% if section.description is defined and section.description -%}{% set description = section.description %}{%- endif -%}
+  {% set description = section?.description or page?.description or "Pete's Personal Site" %}
 
   {# fallback default image #}
-  {% set image = "https://photos.peterlyons.com/2024/2024-05-11-01HXMRG0A0VZY2EDBCHBVVVGEF.2048.jpg" %}
-  {% if page.extra.image is defined and page.extra.image -%}{% set image = page.extra.image %}{%- endif -%}
-  {% if section.extra.image is defined and section.extra.image -%}{% set image = section.extra.image %}{%- endif -%}
+  {% set image = section?.extra?.image or page?.extra?.image or "https://photos.peterlyons.com/2024/2024-05-11-01HXMRG0A0VZY2EDBCHBVVVGEF.2048.jpg" %}
   <!-- Twitter -->
   <meta name="twitter:site" content="@focusaurus">
   <meta name="twitter:creator" content="@focusaurus">

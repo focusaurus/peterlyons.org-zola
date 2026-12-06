@@ -7,7 +7,7 @@ Allow me to pose a question. What could be better than roller derby?  That's ri
 
 ![Roller Derby](https://peterlyons-org.s3.amazonaws.com/photos/bend_2008_part_1/110_roller_dolls.jpg)
 
-{{ youtube(id="N1zogFj34Qw") }}
+{{ <youtube id="N1zogFj34Qw" /> }}
 
 Today I walked up the nearby [Pilot Butte](http://en.wikipedia.org/wiki/Pilot_Butte_(Oregon)) and got a nice look across the town.
 

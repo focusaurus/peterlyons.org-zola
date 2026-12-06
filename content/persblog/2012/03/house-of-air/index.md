@@ -27,4 +27,4 @@ After that Ed joined me and we walked a ways along the coast line there and talk
 
 Waiting to board I realized my flight would arrive after the last RTD bus back to the park and ride where I left my car. Drat. Planning fail. I had to call my assistant Brianna to come pick me up. Note to self for next time.
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

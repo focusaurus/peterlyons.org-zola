@@ -33,7 +33,7 @@ We were glad to be home and looking forward to Thanksgiving.
 
 Here's my "Best of SE Asia Trip" slideshow.
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}
 
 ### Top quotes of the SE Asia Trip with Shannon Hughes
 

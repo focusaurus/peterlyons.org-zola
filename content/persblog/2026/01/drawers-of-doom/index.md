@@ -11,11 +11,11 @@ I have this notion lodged in my brain. Most furniture is large, heavy, lacks han
 
 So when I came across a Jer Woodshop youtube video building shop modular shop cabinets, I was fascinated. Here's the main build video:
 
-{{ youtube(id="suCVWmYdvhI") }}
+{{ <youtube id="suCVWmYdvhI" /> }}
 
 and here's the "nerd-out" video where he talks through the reasoning behind most of the design decisions, dimensions, and how the design evolved over multiple rounds of building these.
 
-{{ youtube(id="42gUDGpvS_o") }}
+{{ <youtube id="42gUDGpvS_o" /> }}
 
 So just based on interest in this type of design and wanting to learn from this build, I added this to my project list.
 
@@ -49,11 +49,11 @@ This was tons of precise measuring and marking. Setting up the workpiece and cla
 
 If I make any more of these, I will cut the top and bottom of each slot on the regular table saw blade for sure. Then I'll probably hog out the remainder with a palm router.
 
-{{ figureplop(url="https://photos.peterlyons.com/2026/2026-01-02-01KDZ1SE0GZKMEQWEHW4H5MK2Y.2048.jpg" caption="2nd attempt at a slot fence and straight edge clamp failure") }}
+{{ <figureplop url="https://photos.peterlyons.com/2026/2026-01-02-01KDZ1SE0GZKMEQWEHW4H5MK2Y.2048.jpg" caption="2nd attempt at a slot fence and straight edge clamp failure" /> }}
 
 ## Drawer jig
 
-{{ figureplop(url="https://photos.peterlyons.com/2025/2025-12-26-01KDDJS2906M4H5D3ZS8SMJ8JZ.2048.jpg" caption="glue up layer 2 of the drawer jig with Laura Kampf inspired signage") }}
+{{ <figureplop url="https://photos.peterlyons.com/2025/2025-12-26-01KDDJS2906M4H5D3ZS8SMJ8JZ.2048.jpg" caption="glue up layer 2 of the drawer jig with Laura Kampf inspired signage" /> }}
 
 The plans and video build the drawers with use of a large jig. So I made that and it mostly worked fine. But the drawer construction process is difficult. In the video, he keeps re-orienting the drawer in a vise. My first drawer failed and I suspect the reason was the clamps holding the jig in place on the bottom moved slightly during these re-vising and the walls were off square and thus the drawer would not fit in the cabinet. I eventually repaired it by sawing off one of the back corners, but from then on we kept our jig on saw horses in the normal orientation and dealt with brad nails by me lying on my back and firing them in from below.
 
@@ -61,9 +61,9 @@ The brad nails had a very high rate of poking out the side. The process we had w
 
 Note sure what I would do if I build more of these. Honestly just "leave each drawer in the clamps for 2 hours until the glue is mostly cured and skip the brad nails altogether" seems appealing relative to the brad nail struggle.
 
-{{ figureplop(url="https://photos.peterlyons.com/2025/2025-12-30-01KDQZR64RPHEQ2927NQWYBS9W.2048.jpg" caption="drawer jig in a vice the way Jer does it") }}
+{{ <figureplop url="https://photos.peterlyons.com/2025/2025-12-30-01KDQZR64RPHEQ2927NQWYBS9W.2048.jpg" caption="drawer jig in a vice the way Jer does it" /> }}
 
-{{ figureplop(url="https://photos.peterlyons.com/2026/2026-01-19-01KFBDMGVRXM26DGKKN096CB18.2048.jpg" caption="flush trimming the edge of the tall 5-slot drawer") }}
+{{ <figureplop url="https://photos.peterlyons.com/2026/2026-01-19-01KFBDMGVRXM26DGKKN096CB18.2048.jpg" caption="flush trimming the edge of the tall 5-slot drawer" /> }}
 
 ## Cabinet assembly minus executive function
 
@@ -114,8 +114,8 @@ Ha ha, no. You can get a steel tool chest at the hardware store for $500. The ma
 
 Actually they came out great!
 
-{{ figureplop(url="https://photos.peterlyons.com/2026/2026-01-26-01KFXTPWS0T1XS1EB2DG99W2FV.2048.jpg" caption="5 cabinets assembled with drawers") }}
+{{ <figureplop url="https://photos.peterlyons.com/2026/2026-01-26-01KFXTPWS0T1XS1EB2DG99W2FV.2048.jpg" caption="5 cabinets assembled with drawers" /> }}
 
 ## Build photo album
 
-{{ plopalbum(path="album.pa.json") }}
+{{ <plopalbum path="album.pa.json" /> }}

@@ -31,4 +31,4 @@ Sunday all day was packing up. I got started on the stage pretty early and many 
 
 Overall I had a blast and I'm looking forward to next year.
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

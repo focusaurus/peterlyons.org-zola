@@ -75,4 +75,4 @@ Overall it was a super awesome trip. Definitely the boat trip through Stockholm 
 
 Here's some photos.
 
-{{ plopalbum(path="2018-09-europe-trip.pa.json") }}
+{{ <plopalbum path="2018-09-europe-trip.pa.json" /> }}

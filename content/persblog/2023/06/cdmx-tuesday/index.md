@@ -12,6 +12,6 @@ It was super fun and an amazing show. Afterward I walked home and had some prett
 
 ## Photos (whole trip)
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}
 
 

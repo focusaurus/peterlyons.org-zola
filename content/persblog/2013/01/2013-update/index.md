@@ -15,7 +15,7 @@ I was glad to reach a point of quiet after those performances and getting the ro
 
 My holiday visit back to NJ was a lot of fun and filled with continuous gluttonous feasting. I gained many pounds but I'm already well on my way back to an acceptable level. We drank egg nog with Maker's Mark, had delicious roast beef, turkey, cookies of all varieties, chocolate torte, corn bread & bacon stuffing, homemade cranberry sauce, and on and on. It was great to visit briefly with my two adorable nephews who are now 3.5 and 1.5 years of age and super fun.
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-12-24-017F71J4R0KZRM7F1KTFMRXPRN.2048.jpg" caption="Merry Egg Nog, y'all") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-12-24-017F71J4R0KZRM7F1KTFMRXPRN.2048.jpg" caption="Merry Egg Nog, y'all" /> }}
 
 Work has been going great lately. The team is getting into the groove and I'm really enjoying the project and our technology stack. I'm working this week on more disciplined use of the pomodoro technique and trying to experiment with alternative routines like no email/web until after lunch and so forth. We'll see how it goes and whether I can stick with it or not.
 

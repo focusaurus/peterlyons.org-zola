@@ -49,7 +49,7 @@ Hopefully, that gives you some idea. For me, the one moment that really captured
 
 ![Mustard vs. Ketchup](https://peterlyons-org.s3.amazonaws.com/photos/burning_man_2008/116_bm_thunderdome.jpg)
 
-{{ youtube(id="Fvnxv817ia8") }}
+{{ <youtube id="Fvnxv817ia8" /> }}
 
 Other notable events include the Battle of the Marching bands in Center Camp. There were five bands including March Fourth from Portland, who kick ass. Also, on Thursday a bunch of folks from my camp designated as the "First Unitarded Congregational Chorus" sang back up while [The Wet Spots](http://www.wetspotsmusic.com/), also camping at Freedom Community, performed.
 
@@ -71,4 +71,4 @@ Sunday morning before dawn I started packing up to head out. I made it to Park C
 
 I'm now here in Golden way way up in the mountains at 9,000 ft. It's a good 25 minutes drive to get down off the mountain and 45 minutes into downtown Boulder. The house is fantastic though. More description and photos later this week.
 
-The rest of the Burning Man photos, which I think in general came out really well, are {{ plopalbum(path="index-72157702638401102.pa.json") }}.
+The rest of the Burning Man photos, which I think in general came out really well, are {{ <plopalbum path="index-72157702638401102.pa.json" /> }}.

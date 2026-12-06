@@ -9,4 +9,4 @@ We ate breakfast in the hotel, then walked to Chinatown. Shannon guided us throu
 
 I was feeling pretty overstimulated (Chinatown Bangkok is bustling!) and jet lagged so we cabbed it back to the hotel to rest before dinner. We at a delicious meal at a higher-end Thai restaurant a few blocks from the hotel. We had some shrimp & pea little appetizer mini-cake thingies, a crab meat dish, and a chicken coconut curry with sticky rice. All very tasty.
 
-{{ plopalbum(path="2014-10-chinatown-food-tour.pa.json") }}
+{{ <plopalbum path="2014-10-chinatown-food-tour.pa.json" /> }}

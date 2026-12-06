@@ -8,7 +8,7 @@ It's been a while since I posted, actually it seems I skipped the entire month o
 
 Saturday I headed out for a great morning of garage sale hopping. I hit about three in Louisville and another four or so in Boulder, plus a stop at Goodwill to donate a bunch of the stuff from spring cleaning and also pick up a stool for the rehearsal studio. I got a great set of shelves for the studio and a few other items super cheap. I stopped to cook some scrambled eggs and sausages and then went out into the yard to hose down and wash off the dusty garage shelves I bought before installing them in Afronauts Tactical Command Center. I chatted with my neighbors Dave and Julie a bit on their way home from walking their yellow lab, Bella.
 
-{{ figureplop(url="https://photos.peterlyons.com/2012/2012-05-05-016WEECVY8MNK8Z1B5W0PK75DG.2048.jpg" caption="New tactical command center at afronauts headquarters") }}
+{{ <figureplop url="https://photos.peterlyons.com/2012/2012-05-05-016WEECVY8MNK8Z1B5W0PK75DG.2048.jpg" caption="New tactical command center at afronauts headquarters" /> }}
 
 After a nap, more spring cleaning ensued. I tackled the music studio and the laundry room which is where my hoarding takes place. The studio is in much better shape now. I plan to donate the vast majority of the books in my house to the library later today. That will free up a lot of shelf space. I've been reading a bunch of interesting blogs lately, one of which is Leo Babauta's [mnmlist](http://mnmlist.com/about/), and although I'm still pretty much an extreme case of "maximalist" in terms of material possesions and lifestyle, I like a lot of what he says and am working to trim down to less-insane-but-still-by-no-means-minimal levels. More on other interesting blogs later.
 
@@ -44,7 +44,7 @@ Then we piled back in the cars and drove to Grand Junction for lunch at a brewer
 
 During the trip, one of the bikers named Rhonda and I were chatting about the heaviness and crappiness of my bike, and she has an old Specialized Stump Jumper that is in disrepair following a crash, which she has now nicely donated to me to try to fix up and get running. So that will be my bike repair educational project sometime in the next month or two, hopefully.
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}
 
 OK, the week prior to that (starting Monday, April 16) was a mostly normal busy week with two rehearsals and aerials. I also was trying to get into mountain biking shape so Monday night Lewis and I biked Doudy Draw to Spring Brook Loop. I biked to the trailhead from my house after work, which was about 18 miles round trip on road and another 5 or so on trails. It took until about 8pm. We saw gorgeous views with the Sun low in the sky as we came to the vista at the top of Spring Brook Loop. Man, Lewis is tall and fast though. He was blowing me away.
 

@@ -7,7 +7,6 @@ build_search_index = false
 title = "The Stretch of Vitality"
 
 [markdown]
-highlight_code = false
 smart_punctuation = false
 
 [extra]

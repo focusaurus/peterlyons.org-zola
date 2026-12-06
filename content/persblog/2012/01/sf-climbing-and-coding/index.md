@@ -13,4 +13,4 @@ Friday morning I stopped briefly at Epicenter Cafe which is supposedly frequente
 
 Overall it was a super fun and productive visit. It basically alternated awesome work related things with awesome social things and I'm sure I'll have fond memories of this particular trip for a while.
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

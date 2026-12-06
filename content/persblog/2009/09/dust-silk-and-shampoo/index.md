@@ -41,4 +41,4 @@ Sunday we did the final tear down and packing of the camp, and when Kori got bac
 
 Overall the burn was even better than last year. First, I was better prepared and knew what to expect, so I spent less time in shock and awe. Mostly it was how great Astral Headwash is and the great gift we gave to the community. I'd love to camp with them again next year if they'll have me back!
 
-{{ plopalbum(path="index-72157677938458798.pa.json") }}.
+{{ <plopalbum path="index-72157677938458798.pa.json" /> }}.

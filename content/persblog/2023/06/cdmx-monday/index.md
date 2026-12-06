@@ -12,4 +12,4 @@ It was pouring rain most of the time we were there so by the time I got home the
 
 Photos from the whole trip:
 
-{{ plopalbum(path="album-01.pa.json") }}
+{{ <plopalbum path="album-01.pa.json" /> }}

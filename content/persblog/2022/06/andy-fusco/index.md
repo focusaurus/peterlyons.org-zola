@@ -6,7 +6,7 @@ date = 2022-06-12T13:40:48Z
 
 I was listening to [Burning For Buddy - A Tribute To The Music Of Buddy Rich](https://album.link/y/OLAK5uy_nIOu1vSYSWDkpoT8_57Nh5MpRVf0TxDAo) in my van recently. It's a great album: killer players, tons of good arrangements, and it's super long. It's 75 minutes and 18 tracks. Easily a double album but it's actually just volume one and they made a whole volume two as well. It features Andy Fusco on lead alto and it got me thinking about him and wanting to check up on him. So I went on youtube and found a concert and some high-production-value videos like this one:
 
-{{ youtube(id="Fuboc4LN9c8") }}
+{{ <youtube id="Fuboc4LN9c8" /> }}
 
 I always was impressed by how tight Andy played with Walt Weiskopf. Listen to the note endings. They are totally synced up mind meld style. I think you can only get that with lots of time gigging together. They played together in Buddy Rich's big band for a few years.
 
@@ -30,4 +30,4 @@ Thank you Paul Cohen! I first connected with Paul via the Manhattan School of Mu
 
 To have access to all these great teachers as well as instrument dealers, repair technicians, mouthpiece makers, etc was such an amazing experience of being in the NJ/NY area. Andy Fusco, you will be missed!
 
-{{ youtube(id="xrO5r_UB64g") }}
+{{ <youtube id="xrO5r_UB64g" /> }}

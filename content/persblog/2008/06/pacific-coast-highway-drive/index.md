@@ -7,4 +7,4 @@ Well, I can officially say that the green machine has made it all the way across
 
 ![](https://peterlyons-org.s3.amazonaws.com/photos/drive_to_sunnyvale_2008/027_redwood.jpg)
 
-{{ plopalbum(path="index-72157677938887778.pa.json") }}
+{{ <plopalbum path="index-72157677938887778.pa.json" /> }}
