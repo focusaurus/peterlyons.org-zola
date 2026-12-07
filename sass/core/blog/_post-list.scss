@@ -1,4 +1,5 @@
 @import "../typography";
+@import "../color";
 
 #subscribe {
   display: block;
@@ -9,14 +10,14 @@
 }
 
 .post {
+  display: grid;
+  grid-template-columns: 100%;
+  justify-items: center;
   text-align: center;
-  width: 100%;
   border-bottom: 1px dashed $colorPrimary;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  padding-bottom: 2em;
+  padding: 1em 0;
 
-  :last-child {
+  &:last-child {
     border-bottom: none;
   }
 }
@@ -24,18 +25,12 @@
 .postTitle {
   text-decoration: none;
   font-weight: bold;
-  @include font-size(-1, 2);
 
   &:hover {
     text-decoration: underline;
   }
-  @media only screen and (min-width: 600px) {
-    @include font-size(0, 2);
-  }
 }
 
 .postDate {
-  width: 100%;
-  text-align: center;
-  @include font-size(-1, 1);
+  font-size: 90%;
 }

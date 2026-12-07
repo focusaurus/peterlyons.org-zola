@@ -4,10 +4,68 @@
 @import "typography";
 @import "position";
 
+$breakpoint: 1000px;
+
+// Adapted from tidy-site's centered-column mixin.
+// Content is a single grid column and narrow items like images are
+// centered horizontally without needing any classes in the markup.
+// .content already caps the overall width, so the column just fills it.
+@mixin centered-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+
+  // Text blocks span the full column and stay left-aligned.
+  // Only media and other narrow items get centered.
+  p,
+  blockquote,
+  pre,
+  ul,
+  ol,
+  table,
+  hr,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    justify-self: stretch;
+  }
+
+  // Browser default auto side margins would shrink an hr to nothing
+  hr {
+    width: 100%;
+  }
+
+  // Grid items don't collapse adjacent margins, so drop the top
+  // margin on paragraphs and let the bottom margins do the spacing.
+  > p {
+    margin-top: 0;
+  }
+
+  // Keep anything (third party embeds, etc) from overflowing the
+  // grid and forcing horizontal scrollbars.
+  * {
+    max-width: 100%;
+  }
+
+  // Work around markdown wrapping images in paragraphs.
+  // Keep narrow images centered.
+  p > img:only-child {
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+section.grid {
+  @include centered-column;
+}
+
 body > nav {
   position: fixed;
   display: none;
-  @media only screen and (min-width: 800px) {
+  @media only screen and (min-width: $breakpoint) {
     display: block;
   }
 }
@@ -23,7 +81,7 @@ body > nav.open {
 
 .navMenuButton {
   display: inline;
-  @media only screen and (min-width: 800px) {
+  @media only screen and (min-width: $breakpoint) {
     display: none;
   }
 }
@@ -46,17 +104,15 @@ header {
     line-height: 1.1em;
     padding-bottom: 0.5em;
     margin: 0;
-    font-family: $headerFont;
-    @include font-size(2, 1);
+    font-size: 160%;
   }
 }
 
+// Single centered column. Fluid on small screens, capped at a
+// readable line length on large ones. No breakpoint needed.
 .content {
-  margin: 1em;
-  width: 30em;
-  @media only screen and (min-width: 600px) {
-    margin: 1em auto;
-  }
+  margin: 1vw auto;
+  max-width: min(95vw, 40em);
 }
 
 .license {
@@ -70,7 +126,7 @@ header {
   }
 
   p {
-    @include font-size(-2);
+    font-size: 80%;
     margin-top: 1em;
   }
 
@@ -89,7 +145,7 @@ footer p {
 
 footer > nav {
   display: block;
-  @media only screen and (min-width: 800px) {
+  @media only screen and (min-width: $breakpoint) {
     display: none;
   }
 }

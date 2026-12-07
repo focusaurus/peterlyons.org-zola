@@ -1,8 +1,6 @@
 {% component video(url) %}
-<div style="max-width: 100%; aspect-ratio: 16/9;">
-    <video controls style="width: 100%; height: auto;">
-      <source src="{{url}}" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
-  </div>
+<video class="video-landscape" controls>
+  <source src="{{url}}" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 {% endcomponent video %}

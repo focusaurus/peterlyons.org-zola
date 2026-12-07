@@ -1,0 +1,8 @@
+// Responsive embedded videos via the CSS aspect-ratio property.
+// https://dev.to/deammer/embed-responsive-youtube-videos-in-2021-5dkh
+.video-landscape {
+  display: block;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: auto;
+}

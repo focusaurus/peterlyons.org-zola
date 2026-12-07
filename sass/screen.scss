@@ -3,6 +3,7 @@
 @import "core/typography";
 @import "core/base-typography";
 @import "core/layout";
+@import "core/videos";
 
 body {
   background-color: $colorPrimaryBackground;
@@ -76,10 +77,7 @@ pre {
 
 @import "home";
 @import "home-typography";
-@import 'core/blog/blog-typography';
-@import 'core/blog/create-post';
 @import 'core/blog/post-list';
 @import 'core/blog/view-post';
-@import 'bands';
 @import 'oberlin';
 @import 'plopalbum';
