@@ -6,11 +6,11 @@
 {% block body %}
 {{ page.content | safe }}
 <section class="filters">
-  <span class="filter direction east active" onclick="filterDirection('east');">eastbound</span>
-  <span class="filter direction west" onclick="filterDirection('west');">westbound</span>
-  <span class="filter day weekday active" onclick="filterDay('weekday');">Weekday</span>
-  <span class="filter day saturday" onclick="filterDay('saturday');">Saturday</span>
-  <span class="filter day sunday" onclick="filterDay('sunday');">Sunday</span>
+  <span class="filter direction east active" data-direction="east">eastbound</span>
+  <span class="filter direction west" data-direction="west">westbound</span>
+  <span class="filter day weekday active" data-day="weekday">Weekday</span>
+  <span class="filter day saturday" data-day="saturday">Saturday</span>
+  <span class="filter day sunday" data-day="sunday">Sunday</span>
 </section>
 {% set routes = load_data(path="content/bus/routes.json") %}
 {% for k, timetable in routes %}

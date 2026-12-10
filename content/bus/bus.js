@@ -33,3 +33,10 @@ const display = () => {
     }
   });
 };
+
+document.addEventListener("click", (event) => {
+  const el = event.target.closest(".filter");
+  if (!el) return;
+  if (el.dataset.direction) filterDirection(el.dataset.direction);
+  if (el.dataset.day) filterDay(el.dataset.day);
+});

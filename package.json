@@ -3,8 +3,8 @@
   "version": "8.0.0",
   "description": "Static web site for peterlyons.org",
   "scripts": {
-    "build": "./scripts-container/build.sh",
     "test": "node --test \"tests/**/*.test.ts\"",
+    "lint": "oxlint",
     "typecheck": "tsc"
   },
   "repository": {
@@ -26,6 +26,7 @@
     "@types/node": "^26.6.11",
     "@types/serve-handler": "^6.1.4",
     "cheerio": "^1.1.2",
+    "oxlint": "^1.97.0",
     "serve-handler": "6.1.6",
     "slug": "11.0.1",
     "typescript": "^7.0.2"
