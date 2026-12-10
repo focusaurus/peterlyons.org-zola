@@ -4,7 +4,8 @@
   "description": "Static web site for peterlyons.org",
   "scripts": {
     "build": "./scripts-container/build.sh",
-    "test": "find tests -name '*-tap.js' | xargs tap"
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "typecheck": "tsc"
   },
   "repository": {
     "type": "git",
@@ -22,10 +23,12 @@
   },
   "homepage": "https://github.com/focusaurus/peterlyons.org-zola#readme",
   "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/serve-handler": "^6.1.4",
     "cheerio": "^1.1.2",
     "serve-handler": "6.1.6",
     "slug": "11.0.1",
-    "supertest": "7.1.4",
-    "tap": "21.5.0"
-  }
+    "typescript": "^7.0.2"
+  },
+  "type": "module"
 }

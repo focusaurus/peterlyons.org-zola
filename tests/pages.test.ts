@@ -1,5 +1,4 @@
-"use strict";
-const { testUri } = require("./utils");
+import { testUri } from "./utils.ts";
 
 testUri("/", {
   match: ["Peter Lyons", "personal", "Bands", "Oberlin", "Creative Commons"],
