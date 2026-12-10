@@ -1,83 +1,101 @@
-@import "core/reset";
-@import "core/color";
-@import "core/typography";
-@import "core/base-typography";
-@import "core/layout";
-@import "core/videos";
+// Files prefixed with "core-*" are site agnostic, copied verbatim from
+// tidy-site (https://github.com/focusaurus/tidy-site). Don't edit them here.
+//
+// Cascade layer order: core, site, page. Must come first.
+@use "core-layers";
+// https://necolas.github.io/normalize.css/
+@use "core-normalize";
+@use "core-layout";
+@use "core-fonts";
+@use "core-videos";
 
-body {
-  background-color: $colorPrimaryBackground;
-  color: $colorPrimary;
-}
-button {
-  background-color: $colorCodeBackground;
-  color: $colorSiteHeader;
-  border-radius: 0.4em;
-}
-button:focus {
-  outline: none;
-}
-button:disabled {
-  color: $colorPrimaryBackground;
-  border: none;
-}
-blockquote {
-  background-color: $colorCodeBackground;
-  padding: 0.5em 1em;
-}
-a {
-  color: $colorLink;
-}
-a:hover {
-  color: $colorLinkHover;
-  text-decoration: none;
-}
-em {
-  font-style: italic;
-}
-h1,
-h2,
-h3 {
-  color: $colorHeader;
-}
-strong {
-  font-weight: bold;
-}
-li {
-  margin-left: 2em;
-}
-ul li {
-  list-style-type: disc;
-}
-ol li {
-  list-style-type: decimal;
-}
-code,
-pre {
-  background-color: $colorCodeBackground;
-  color: $colorCode;
-}
-code {
-  padding: 0 0.2em;
-}
-pre {
-  margin: 1em 0;
-  overflow: auto;
-  padding: 1em;
-}
-.clear {
-  clear: both;
-}
-.none {
-  display: none;
-}
-.content.navOpen {
-  opacity: 0.5;
-}
+// Styles custom to this site
+@use "layout";
+@use "navigation";
+@use "images";
+@use "plopalbum";
 
-@import "home";
-@import "home-typography";
-@import 'core/blog/post-list';
-@import 'core/blog/view-post';
-@import 'oberlin';
-@import 'plopalbum';
+// Styles specific to particular pages
+@use "blog";
+@use "oberlin";
+
+@use "colors" as *;
+@use "fonts" as *;
+
+// Site-wide element styles
+@layer site {
+  html {
+    font-family: $brand-font-body;
+  }
+
+  body {
+    margin: 0;
+    background-color: $brand-background;
+    color: $brand-text;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: $brand-font-heading;
+    color: $brand-heading;
+    line-height: 1.3;
+  }
+
+  h1 {
+    font-size: 150%;
+  }
+
+  h2 {
+    font-size: 130%;
+  }
+
+  h3 {
+    font-size: 120%;
+  }
+
+  a {
+    color: $brand-link;
+    &:hover {
+      color: $brand-link-hover;
+      text-decoration: none;
+    }
+  }
+
+  code,
+  pre {
+    font-family: $brand-font-code;
+    color: $brand-code;
+  }
+
+  code {
+    padding: 0 0.2em;
+  }
+
+  // Fenced code blocks are inverted: dark background, blue text
+  pre:has(code),
+  pre:has(code) code {
+    color: $brand-code-block;
+    background-color: $brand-code-block-background;
+  }
+
+  pre {
+    padding: 1em;
+    overflow: auto;
+    font-size: 90%;
+    line-height: 1.2;
+  }
+
+  blockquote {
+    margin: 0 0 1em;
+    padding: 0.5em 1em;
+    background-color: $brand-tint-light;
+  }
+
+  button {
+    background-color: $brand-tint-light;
+    color: $brand-code;
+    border-radius: 0.4em;
+    font-weight: bold;
+  }
+}

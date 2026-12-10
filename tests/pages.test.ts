@@ -2,7 +2,7 @@ import { testUri } from "./utils.ts";
 
 testUri("/", {
   match: ["Peter Lyons", "personal", "Bands", "Oberlin", "Creative Commons"],
-  selectors: ["body .content", ".content > header", "nav.site", ".license"]
+  selectors: ["main", "body > header", "nav.menu", "button.open-nav", "footer nav", ".license"]
 });
 testUri("/bands/", { match: ["Gora Gora Orkestar"] });
 testUri("/favorites/", { match: ["Imogen"] });

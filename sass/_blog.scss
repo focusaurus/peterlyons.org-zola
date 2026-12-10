@@ -1,0 +1,58 @@
+@use "colors" as *;
+
+@layer page {
+  // Blog index (post-list.html)
+  #subscribe {
+    display: block;
+  }
+
+  .posts {
+    justify-self: stretch;
+    margin-top: 1em;
+  }
+
+  .post {
+    display: grid;
+    grid-template-columns: 100%;
+    justify-items: center;
+    text-align: center;
+    padding: 0.5em 0;
+    margin-bottom: 1em;
+    &:nth-child(even) {
+      background-color: $brand-tint;
+    }
+    &:nth-child(odd) {
+      background-color: $brand-tint-light;
+    }
+  }
+
+  .postTitle {
+    text-decoration: none;
+    font-weight: bold;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .postDate {
+    font-size: 90%;
+  }
+
+  // Single post (post.html)
+  article .date {
+    justify-self: stretch;
+    text-align: right;
+  }
+
+  nav.blog {
+    margin-top: 2em;
+
+    ul {
+      list-style-type: none;
+    }
+
+    li {
+      margin-top: 1em;
+    }
+  }
+}

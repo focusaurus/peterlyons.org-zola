@@ -1,0 +1,79 @@
+@use "colors" as *;
+
+$big: 48px;
+
+@layer site {
+  button.open-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    margin-right: 5px;
+    border: none;
+    font-size: $big;
+    font-weight: normal;
+    color: $brand-dark;
+    background: transparent;
+    line-height: 0.8em;
+    text-decoration: none;
+    // Necessary to be above certain third party content
+    z-index: 1;
+    &:hover {
+      cursor: pointer;
+    }
+    &.open {
+      display: none;
+    }
+  }
+
+  nav.menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    display: none;
+    background-color: $brand-tint-light;
+    z-index: 1;
+
+    button.close-nav {
+      position: absolute;
+      top: 0;
+      right: 5px;
+      line-height: 0.8em;
+      border: none;
+      background: transparent;
+      color: $brand-dark;
+      font-size: $big;
+      font-weight: normal;
+      &:hover {
+        cursor: pointer;
+      }
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: $brand-dark;
+      font-size: 150%;
+      &:hover {
+        background-color: $brand-tint;
+      }
+      &.current {
+        font-weight: bold;
+        background-color: $brand-tint-lightest;
+      }
+    }
+
+    &.open {
+      display: grid;
+      height: 100vh;
+      width: 100vw;
+      grid-template-columns: 1fr;
+      place-items: stretch;
+    }
+  }
+
+  footer nav a.current {
+    font-weight: bold;
+  }
+}

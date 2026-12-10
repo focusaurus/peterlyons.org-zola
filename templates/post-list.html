@@ -1,15 +1,17 @@
 {% extends "layout.html" %}
-{% block body %}
-<h1>{{ section.title }}</h1>
-<a class="button" id="subscribe" href="/atom.xml">
-  <img class="icon" src='/images/feed.png' height="24" alt='Subscribe to my Atom feed' title='Subscribe to my Atom Feed' />
-</a>
-<div class="posts">
-  {% for page in section.pages %}
-  <div class="post">
-    <a href="{{ page.path | safe }}" class="postTitle">{{ page.title }}</a>
-    <span class="postDate">{{ page.date | date(format="%B %d, %Y") }}</span>
+{% block main %}
+<section class="grid">
+  <h1>{{ section.title }}</h1>
+  <a class="button" id="subscribe" href="/atom.xml">
+    <img class="icon" src='/images/feed.png' height="24" alt='Subscribe to my Atom feed' title='Subscribe to my Atom Feed' />
+  </a>
+  <div class="posts">
+    {% for page in section.pages %}
+    <div class="post">
+      <a href="{{ page.path | safe }}" class="postTitle">{{ page.title }}</a>
+      <span class="postDate">{{ page.date | date(format="%B %d, %Y") }}</span>
+    </div>
+    {% endfor %}
   </div>
-  {% endfor %}
-</div>
-{% endblock body %}
+</section>
+{% endblock main %}

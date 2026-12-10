@@ -1,0 +1,70 @@
+@use "core-layout" as *;
+@use "colors" as *;
+@use "fonts" as *;
+
+@layer site {
+  p {
+    margin: 0;
+    margin-bottom: 0.6em;
+  }
+
+  section.grid,
+  article.grid,
+  header.grid,
+  footer.grid,
+  nav.blog {
+    @include centered-column;
+  }
+
+  section.grid,
+  article.grid {
+    img {
+      margin-bottom: $pad;
+    }
+  }
+
+  // Site title banner
+  header.grid {
+    padding-bottom: 0;
+
+    h1 {
+      justify-self: stretch;
+      margin: 0;
+      padding-bottom: 0.5em;
+      border-bottom: 3px solid $brand-dark;
+      font-family: $brand-font-heading;
+      font-size: 160%;
+      letter-spacing: 0.3em;
+      line-height: 1.1;
+    }
+
+    a {
+      color: $brand-dark;
+      text-decoration: none;
+    }
+  }
+
+  footer.grid {
+    margin-top: 2em;
+
+    nav a {
+      display: block;
+      line-height: 200%;
+      text-decoration: none;
+    }
+  }
+
+  .license {
+    // smaller font would otherwise shrink the 75ch max-width from centered-column
+    max-width: 100%;
+    margin-top: 2em;
+    padding-top: 1em;
+    border-top: 1px solid $brand-tint-light;
+    color: $brand-tint-light;
+    font-size: 80%;
+
+    a {
+      color: $brand-tint-light;
+    }
+  }
+}

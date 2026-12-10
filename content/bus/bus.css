@@ -2,6 +2,10 @@ div.timetable {
   display: grid;
   grid-template-columns: auto auto auto;
   gap: 0 0.5em;
+  /* light panel so the blue/orange times stay readable on the blue site background */
+  background-color: #e5f1fa;
+  padding: 0.5em;
+  border-radius: 0.4em;
 }
 
 span.th {

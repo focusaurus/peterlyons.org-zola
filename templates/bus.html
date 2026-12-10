@@ -3,7 +3,8 @@
 {{ super() }}
 <link rel="stylesheet" href="{{page.path}}/bus.css">
 {% endblock style %}
-{% block body %}
+{% block main %}
+<section class="grid">
 {{ page.content | safe }}
 <section class="filters">
   <span class="filter direction east active" data-direction="east">eastbound</span>
@@ -33,7 +34,8 @@
   </div>
 </section>
 {% endfor %}
-{% endblock body %}
+</section>
+{% endblock main %}
 {% block scripts %}
 {{ super() }}
 <script src="{{page.path}}bus.js" async=true></script>

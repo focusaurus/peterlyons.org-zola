@@ -1,0 +1,20 @@
+// Brand colors. Prefixed with $brand- so `grep brand-` finds every use.
+// Curious blue theme shared with peterlyons.com.
+// Inspired by random color contrasts
+// https://botsin.space/@randomColorContrasts/112856275726324410
+@use "sass:color";
+
+$brand-blue: #3d95d6; // curious blue
+$brand-dark: #0a1122; // black pearl
+
+$brand-background: $brand-blue;
+$brand-text: $brand-dark;
+$brand-heading: $brand-dark;
+$brand-link: $brand-dark;
+$brand-link-hover: color.adjust($brand-dark, $lightness: 25%);
+$brand-code: color.adjust($brand-dark, $lightness: 20%);
+$brand-code-block: $brand-blue;
+$brand-code-block-background: $brand-dark;
+$brand-tint: color.adjust($brand-blue, $lightness: 10%);
+$brand-tint-light: color.adjust($brand-blue, $lightness: 30%);
+$brand-tint-lightest: color.adjust($brand-blue, $lightness: 40%);

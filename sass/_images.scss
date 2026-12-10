@@ -1,0 +1,11 @@
+@layer site {
+  figure {
+    // normalize's 40px side margins waste space on phones
+    margin: 0 0 2em;
+  }
+
+  figcaption {
+    text-align: center;
+    font-style: italic;
+  }
+}

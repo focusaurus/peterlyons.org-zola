@@ -1,3 +1,4 @@
-{% component youtube(id) %}
-<iframe class="video-landscape" src="https://www.youtube-nocookie.com/embed/{{id}}" allowfullscreen></iframe>
-{% endcomponent youtube %}
+{# Usage: {{ <youtube id="FEnRpy9Xfes" /> }} orientation defaults to landscape, or pass orientation="portrait" #}
+{% component youtube(id, orientation="landscape") -%}
+<iframe class="video-{{ orientation }}" src="https://www.youtube-nocookie.com/embed/{{ id }}" allowfullscreen></iframe>
+{%- endcomponent youtube %}

@@ -1,6 +1,7 @@
-{% component video(url) %}
-<video class="video-landscape" controls>
-  <source src="{{url}}" type="video/mp4">
+{# Usage: {{ <video url="https://…/clip.mp4" /> }} orientation defaults to landscape, or pass orientation="portrait" #}
+{% component video(url, orientation="landscape") -%}
+<video class="video-{{ orientation }}" controls>
+  <source src="{{ url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
-{% endcomponent video %}
+{%- endcomponent video %}
