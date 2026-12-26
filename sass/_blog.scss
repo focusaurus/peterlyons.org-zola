@@ -46,13 +46,22 @@
 
   nav.blog {
     margin-top: 2em;
+    border-top: 2px dashed $brand-dark;
+    border-bottom: 2px dashed $brand-dark;
 
-    ul {
-      list-style-type: none;
+    a.blogIndex {
+      padding: 1em;
+      background-color: $brand-tint;
     }
-
-    li {
+    div.previous, div.next {
       margin-top: 1em;
+      padding: 1em;
+    }
+    div.previous {
+      background-color: $brand-tint-light;
+    }
+    div.next{
+      background-color: $brand-tint;
     }
   }
 }

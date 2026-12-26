@@ -7,13 +7,16 @@
 </article>
 <nav class="blog grid">
   <a class="blogIndex" href="/{{ page.components[0] }}/">back to blog index</a>
-  <ul>
-    {% if page.earlier %}
-    <li>Previous page <a class="previous" href="/{{ page.components[0] | safe }}/{{ page.earlier.slug | safe }}">{{ page.earlier.title }}</a></li>
+  {# sorted newest first, so "higher" is the older post #}
+    {% if page.higher %}
+    <div class="previous">
+    Previous post: <a class="previous" href="{{ page.higher.path | safe }}">{{ page.higher.title }}</a>
+    </div>
     {% endif %}
-    {% if page.later %}
-    <li>Next page <a class="next" href="/{{ page.components[0] | safe }}/{{ page.later.slug | safe }}">{{ page.later.title }}</a></li>
+    {% if page.lower %}
+    <div class="next">
+    Next post: <a class="next" href="{{ page.lower.path | safe }}">{{ page.lower.title }}</a>
+    </div>
     {% endif %}
-  </ul>
 </nav>
 {% endblock main %}
