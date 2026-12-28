@@ -2,6 +2,8 @@
   transparent = true
 title = "Hippies on stilts and hitchhikers with snowboards"
 date = 2008-04-14T09:58:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-04-13-01353S0PR8MDW6A2XWAK5YQNPA.2048.jpg"
 +++
 I headed out Saturday morning for Oregon. My landlord made me some banana bread (non-NYC people are just nicer). It was a gorgeous day and there was lots of new things to see along the way. The farmland in eastern Oregon is quite different from others I have seen in Ohio or the Midwest. There were lots of tractors and stacks of hay bales and so forth. A few cool looking run down barns and houses, but I didn't notice them in time to stop.
 

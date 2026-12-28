@@ -2,6 +2,8 @@
   transparent = true
 title = "True False Film Festival 2016"
 date = 2016-03-16T23:46:11.855Z
+[extra]
+image = "https://photos.peterlyons.com/2016/2016-03-04-01AD19404G6RPSH1K00P6X559D.2048.jpg"
 +++
 Early this month Gora Gora Orkestar went to perform at [True False Film Festival](http://truefalse.org/) in Columbia, Missouri. It's a big event in the region with a long history and lots of enthusiasm driving it forward. We were very excited to be asked to participate.
 

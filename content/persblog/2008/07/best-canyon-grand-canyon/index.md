@@ -2,6 +2,8 @@
   transparent = true
 title = "Best Canyon: Grand Canyon"
 date = 2008-07-27T11:48:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-07-26-013DFY9N783SBMPRRXT6964HWA.2048.jpg"
 +++
 As soon as I saw the very first vista walking up to the rim from parking lot A, I stopped breathing.
 

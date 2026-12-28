@@ -2,6 +2,8 @@
   transparent = true
 title = "San Francisco Walkabout"
 date = 2012-01-24T19:33:23.088Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-01-23-016M600CMGY07RX7RKM1VV57V2.2048.jpg"
 +++
 Had a great day in San Francisco yesterday. In the morning I walked around SoMa a bit and grabbed a breakfast of pancakes, eggs, and bacon. I stopped briefly at Sightglass coffee just to check it out and code offline a bit. Then I checked back in at home before heading out to meet Tess.
 

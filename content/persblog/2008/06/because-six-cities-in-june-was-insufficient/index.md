@@ -2,6 +2,8 @@
   transparent = true
 title = "Because six cities in June was insufficient"
 date = 2008-06-14T11:15:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-06-09-0139QMB6MGD0RERRHJPXQ7DV41.2048.jpg"
 +++
 ![](https://peterlyons-org.s3.amazonaws.com/photos/los_angeles_june_2008/007_drive_sunnyvale_to_LA.jpg)
 

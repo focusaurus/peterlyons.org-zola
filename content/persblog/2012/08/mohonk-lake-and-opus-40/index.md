@@ -2,6 +2,8 @@
   transparent = true
 title = "Mohonk Lake and Opus 40"
 date = 2012-08-15T17:43:20.954Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-08-14-0174JPJGNR8ZWZVQ7JR7NZRWPQ.2048.jpg"
 +++
 {{ <plopalbum path="album-01.pa.json" /> }}
 

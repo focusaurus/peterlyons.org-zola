@@ -2,6 +2,8 @@
   transparent = true
 title = "Photo update"
 date = 2007-11-18T07:51:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2004/2004-03-25-00ZE0FQ6K0FCJS2F0V4V5TWGDK.2048.jpg"
 +++
 OK, I've finally caught up on posting photos.
 

@@ -2,6 +2,8 @@
   transparent = true
 title = "Cirque Side of the Moon"
 date = 2013-02-09T15:20:04.036Z
+[extra]
+image = "https://photos.peterlyons.com/2013/2013-02-08-017JXY70KRFJG6WX3C1AW0H3VB.2048.jpg"
 +++
 Last night was an awesome performance by the MOTH Poetic Circus. They did a show called "Cirque Side of the Moon" choreographed to Pink Floyd's "Dark Side of the Moon" which was performed live by tribute band Wish We Were Floyd. There were acrobats doing Chinese pole, fabric, hoop, chain, triangel, and arm balances.
 

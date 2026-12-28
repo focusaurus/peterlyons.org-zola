@@ -2,6 +2,8 @@
   transparent = true
 title = "CDMX Sunday"
 date = 2023-06-08T15:13:07Z
+[extra]
+image = "https://photos.peterlyons.com/2023/2023-06-04-01H23EAWK0D6RM1HMHDADQRZ61.2048.jpg"
 +++
 
 Sunday I did my new bodyweight fitness routine that I am trying to switch over to after letting my gym membership in Malone expire. Then I headed to nearby Happy Day Cafe for a latte and a chocolate babka. I sat and read a cute illustrated book about artist Keith Harring which I found in my airbnb. It's one of my favorite ways to spend a Sunday morning.

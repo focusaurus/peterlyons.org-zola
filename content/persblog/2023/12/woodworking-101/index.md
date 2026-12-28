@@ -2,6 +2,8 @@
   transparent = true
 title = "Woodworking 101"
 date = 2023-12-03T17:38:21Z
+[extra]
+image = "https://photos.peterlyons.com/2023/2023-12-03-01HGR16448W2MNGRF3XY32XQXS.2048.jpg"
 +++
 
 {{ <figureplop url="https://photos.peterlyons.com/2023/2023-12-03-01HGR16448W2MNGRF3XY32XQXS.2048.jpg" caption="" /> }}

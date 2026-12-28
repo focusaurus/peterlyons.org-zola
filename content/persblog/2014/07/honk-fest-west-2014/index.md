@@ -2,6 +2,8 @@
   transparent = true
 title = "Honk Fest West 2014"
 date = 2014-07-06T18:38:05.272Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-06-18-018TQEGH500Z9P7HXMYW4FK9SV.2048.jpg"
 +++
 The second week in June started a flurry of music activity. Friday we played at the Anythink Library in Thornton, which was OK. Saturday morning we rode up to Fort Collins to play the Taste of Fort Collins festival. We were the first live music slot at noon, so there wasn't much of an audience gathered yet, which was a bummer, but it was fun cruising around the booths.
 

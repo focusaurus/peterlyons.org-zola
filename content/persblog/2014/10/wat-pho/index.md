@@ -2,6 +2,8 @@
   transparent = true
 title = "Wat Pho"
 date = 2014-10-29T07:46:36.567Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-10-26-019565THXGX0MRJQS8H25187Q3.2048.jpg"
 +++
 Our second full day in Bangkok we took a taxi to Wat Pho where a huge resting Buddha occupies the main temple, captured in his moment of reaching Nirvana just prior to death. Shannon found it very pretty and I found it very crowded. There were lots of fascinating stone statues apparently brought from China as ballast on transport ships and then left in Thailand.
 

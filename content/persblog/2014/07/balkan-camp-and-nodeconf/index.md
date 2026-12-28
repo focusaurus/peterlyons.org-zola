@@ -2,6 +2,8 @@
   transparent = true
 title = "Balkan Camp and NodeConf"
 date = 2014-07-06T18:47:05.507Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-07-03-018VYCJ388KD53XJ1JJCDFCVDD.2048.jpg"
 +++
 After Honk Fest West, I had just a few days home. On that Friday, March Fourth Marching Band played the Louisville Street Faire, so I held a BBQ at my house beforehand and then we walked to watch the band, which was really fun. Afterward the whole burner community from the concert came to my house for an after party, including a couple of the M4 band members, which went until after 2 AM. I cleaned up the house and got to sleep around 3 AM, but needed to get up at 5:45 AM to catch the bus to the airport for Balkan Camp.
 

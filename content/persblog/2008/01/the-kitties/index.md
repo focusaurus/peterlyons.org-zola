@@ -2,6 +2,8 @@
   transparent = true
 title = "The Kitties"
 date = 2008-01-07T12:35:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-01-17-012Y4HTKSR0F7XJQNWAZT15X1M.2048.jpg"
 +++
 I'm all settled in here in Boulder now.  The cats are friendly and funny.
 

@@ -2,6 +2,8 @@
 transparent = true
 title = "A place to call home"
 date = 2009-06-28T07:52:36.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-07-26-014AVA49S0RE5DWPC5ANYHV4S6.2048.jpg"
 +++
 {{ <plopalbum path="index-72157705925611785.pa.json" /> }}
 

@@ -2,6 +2,8 @@
   transparent = true
 title = "El Paso"
 date = 2022-12-16T00:20:58Z
+[extra]
+image = "https://photos.peterlyons.com/2022/2022-12-10-01GKXSHJ88WAAJZDKJ4VQ0GSG0.2048.jpg"
 +++
 
 Stella and I are on a lengthy winter road trip. We started by departing Malone for family Thanksgiving in NJ. From there we did the big long drive toward El Paso. We stopped in Roanoke, VA the first night and enjoyed a nice hotel. We then headed west on I-40 and spent the second night in Jackson, TN. We made it all the way to Oklahoma City on the third night and then into El Paso the next day.

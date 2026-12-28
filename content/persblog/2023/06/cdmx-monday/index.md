@@ -2,6 +2,8 @@
   transparent = true
 title = "CDMX Monday"
 date = 2023-06-08T15:18:18Z
+[extra]
+image = "https://photos.peterlyons.com/2023/2023-06-05-01H265HT58BSN3E2HWDMG28WTQ.2048.jpg"
 +++
 
 Monday we were going to work from the WeWork which is Jon's normal office. They have the security systems set a bit too tight so it's literally more hassle to get into the WeWork office then to enter the country through customs. It's a QR code which must be for your exact date and time, photo, photo of your ID, facial recognition turnstile, every interior door is locked and you need your host to swipe their card to get most places.

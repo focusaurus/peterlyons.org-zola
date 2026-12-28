@@ -2,6 +2,8 @@
   transparent = true
 title = "Sibiu"
 date = 2010-08-28T09:08:54.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-08-27-015ASFZW70XX8P3YYZJXBRJ6B2.2048.jpg"
 +++
 Well, I got more of an adventure than I bargained for on Friday. We worked in the morning until about 12:45 and then George, Bogdan, Diana, and I piled into George's car to head toward Sibiu, a central town about a three hour drive from Cluj. However, earlier in the week we had been discussing going to Turda, a nearby town about 20 minutes away, so I was mentally prepared for that. But apparently these guys were enthusiastic about such a long round trip journey so off we went, George aggressively passing cars and trucks as we zipped along the windy 2-lane paved road that serves as the interstate highway. The roads here don't quite cut it as highways: not enough lanes, constant curves, and no concept of exits so the highway just goes right through the center of every town you pass, causing a multimile traffic jam at every city.
 

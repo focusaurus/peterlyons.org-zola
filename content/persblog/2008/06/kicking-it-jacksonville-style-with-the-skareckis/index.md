@@ -2,6 +2,8 @@
   transparent = true
 title = "Kicking it Jacksonville Style with the Skareckis"
 date = 2008-06-22T08:36:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-06-16-013A9FAR30JRSQ92GRW95RGPE8.2048.jpg"
 +++
 Well, I'm having an exciting and lovely time here in Jacksonville. I  
 arrived Saturday night. Sunny had stayed up late to meet me, so I  

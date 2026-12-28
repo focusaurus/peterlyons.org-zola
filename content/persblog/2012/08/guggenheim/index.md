@@ -2,6 +2,8 @@
   transparent = true
 title = "Guggenheim"
 date = 2012-08-14T12:19:59.163Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-08-13-0174G4TZD8P0ZJPPWKGSKTQC53.2048.jpg"
 +++
 {{ <plopalbum path="album-01.pa.json" /> }}
 

@@ -2,6 +2,8 @@
   transparent = true
 title = "Conundrum Hot Springs Backpacking"
 date = 2012-07-31T03:27:45.190Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-07-28-01737FGJRR6M3JZ2JJ54B4H3FX.2048.jpg"
 +++
 Last weekend Jasmine and I did a backpacking trip up to Conundrum Hot Springs. I signed off work around 3 PM Friday and drove 3.5 hours out I-70 to Carbondale. The drive through Glenwood Canyon is pretty spectacular. Jasmine was staying a few nights with friends in Carbondale after spending 3 weeks in Aspen on an "Adventure Nanny" gig. She had a bunch of fancy new gear she was excited to show me as she finished packing up her stuff.
 

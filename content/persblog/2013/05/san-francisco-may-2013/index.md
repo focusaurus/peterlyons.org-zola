@@ -2,6 +2,8 @@
   transparent = true
 title = "San Francisco May 2013"
 date = 2013-05-24T14:58:48.860Z
+[extra]
+image = "https://photos.peterlyons.com/2013/2013-05-12-017TCPWBJR874J2FDD9RJQ99DT.2048.jpg"
 +++
 I flew in to SFO this past Sunday and made my way via mass transit to the airbnb room I had rented in Cole Valley. Before I could even set my bag down in the room, my friend Jonathon (the [airpair](http://airpair.com) founder TXTed me inviting me to lunch with a group of friends. A few minutes later a mini cooper zipped down the block, pulled and aggressive U-turn, and out popped Jonathon from the passenger seat. He was just finishing zipping his pants and buckling his belt, which he explained was due to coming straight from a 2-hour Bikram yoga class. I hopped in the back and Saharose, Jonathon's friend, whizzed us up to Twin Peaks with the sun roof open on a lovely sunny day.
 

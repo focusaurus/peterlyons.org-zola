@@ -2,6 +2,8 @@
 title = "MFT Workbench"
 date = 2026-12-05T01:56:11Z
 transparent = true
+[extra]
+image = "https://photos.peterlyons.com/2026/2026-11-25-01M89ATV08MNMPYS84HNJ27JVV.2048.jpg"
 +++
 
 I built a new workbench for woodworking. It's based on the SmartBench by Ron Paulk. So it has a grid of dog holes compatible with Multifunction Table (MFT) bench dogs. I found the material for the aprons/stretchers as a beefy bed frame for free on the curb, so Stella snatched those up in the van (I was on my bike when I first discovered them). I was able to rip them into nice boards: 2 layers of 3/4" plywood laminated together plus a nice veneer. I was keen to incorporate the Bennington R8 casters for this one. All of my prior benches had locking casters, so moving was easy, but even with the brakes on, none of them were very stable when I needed them to not budge. This bench is much better for that.

@@ -2,6 +2,8 @@
   transparent = true
 title = "Tool"
 date = 2009-07-20T09:48:57.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-07-18-014A7VEJQGSCK7K1YVC9VZ9BPE.2048.jpg"
 +++
 Wow. Super fun weekend. Friday Erin and I met up with Elise's crew at Lazy Dog for the tail end of Happy Hour. Then we grabbed some quick but tasty Tibet dumplings and scooted into the theater just in time for Public Enemies. Sadly it was crowded so we ended up forced to take the only pair of seats left in the front row. I thought the movie was a bit blah and too long. Hard to comment otherwise since we were mostly craning our necks to look at pores - the cinematography featured a lot of extreme close-ups of faces.
 

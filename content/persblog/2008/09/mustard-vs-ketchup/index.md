@@ -2,6 +2,8 @@
   transparent = true
 title = "Mustard vs. Ketchup"
 date = 2008-09-04T10:26:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-08-28-013G558S4RXPKDFRGE4ZHVMMAY.2048.jpg"
 +++
 Ha ha! Burning Man 2008 has been achieved! How fantastic and weird and wonderful. On the drive out there I passed through Las Vegas and drove in bumper to bumper traffic along The Strip, so I had a chance to at least have a peek from the car. These days my hatred of traffic is so intense that when it didn't seem like I would be able to easily park anywhere, I just kept on going.
 

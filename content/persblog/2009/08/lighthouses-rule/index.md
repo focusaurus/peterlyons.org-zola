@@ -2,6 +2,8 @@
   transparent = true
 title = "Lighthouses Rule!"
 date = 2009-08-03T13:04:13.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-08-02-014BE5G79GC949V27TJ7GJFJM6.2048.jpg"
 +++
 So after a 48 hour medical delay today I flew out to San Francisco. My tolerance for air travel grows increasingly low, but I managed to get through it. I got the rental car and made my way to Pat's apartment in the Mission district without any trouble. We chatted a bit there, admired his fetching neighbor across the way who was hanging out on her balcony, and then headed out in search of yummy food. We found a tiny El Salvadorian restaurant that had delicious tamales and popusas. Pat thought it was so good that as we got up to leave he wanted to come right back. Then we hung out in Dolores Park, listened to Michael Jackson blaring on a boom box, and watched cute skinny girls play Frisbee.
 

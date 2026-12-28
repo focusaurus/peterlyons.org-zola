@@ -2,6 +2,8 @@
   transparent = true
 title = "Best. Month. Ever."
 date = 2009-11-02T06:12:18.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-10-31-014JP3ATC0FDBMMSH4JFCR9EBQ.2048.jpg"
 +++
 October 2009 was undoubtedly the best month of my life so far. Back in [this September blog post](/persblog/2009/09/phase-three) I listed a bunch of goals to take my life up a notch. A month later, I'm making big strides on at least three or four of them. Some of them won't kick into high gear until January, but it looks like it will be all systems go, so that's really great.
 

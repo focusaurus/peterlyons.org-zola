@@ -2,6 +2,8 @@
   transparent = true
 title = "SF Climbing and Coding"
 date = 2012-01-30T22:57:46.373Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-01-29-016MMDYMVR2NXMEEDK1FT43VST.2048.jpg"
 +++
 Tuesday and Wednesday last week I spent at the [NodeSummit](http://nodesummit.com/) conference. They ran a shuttle from SoMa near my room, which was convenient. I met a lot of JS coders and did some good networking with companies using node.js and many bay area companies. Tuesday after a long day at the conference I went home to rest and then had a nice dinner at Basil on Folsom St. The portions were small but it was really flavorful. Wednesday night I worked on a coding assignment that was the first step of a job interview, and then I had dinner at Triptych, which had some mixed reviews on yelp but I really liked it.
 

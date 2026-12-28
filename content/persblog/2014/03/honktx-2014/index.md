@@ -2,6 +2,8 @@
   transparent = true
 title = "Honk!Tx 2014"
 date = 2014-03-31T14:01:52.331Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-03-22-018KN1QMT0QS93YDJ08CRT5SP8.2048.jpg"
 +++
 So Gora Gora Orkestar, in our entirety, traveled to Austin, Tx recently for [Honk!Tx 2014](http://www.honktx.org/), a festival of community street bands. This was my second HonkTx and Tung has been to all four of them.
 

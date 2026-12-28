@@ -2,6 +2,8 @@
   transparent = true
 title = "PDX with The Hawk and Big Wave Lew!"
 date = 2008-05-11T23:14:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-05-03-0136PAERJ8DR95NB5RVP834H90.2048.jpg"
 +++
 Wow, that was a totally kick-ass weekend! I left Thursday afternoon to drive to Corvallis, OR because I needed to use a special HP video conferencing room there for an all day meeting Friday.  The drive was northwest on route 20 passing through both the Deschutes National Forest and the Willamette National Forest.  It was stunning.  The road was often thrown into shadow by the dense towering pine trees rising probably around 100 feet on either side of the two lane road.  There were large swaths of dense pine forest.  Early in the trip there were a few fires set here and there I assume as part of some sort of controlled burn process, but they smelled great.  Eventually the road follows a fast running stream and the pine trees relent their complete dominance and allow in some big leafless trees with broad branches that are entirely cloaked in thick green moss.  The whole drive has a decidedly Lord of the Rings feel.
 

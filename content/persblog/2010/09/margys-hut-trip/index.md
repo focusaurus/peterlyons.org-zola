@@ -2,6 +2,8 @@
   transparent = true
 title = "Margy's Hut Trip"
 date = 2010-09-29T08:55:22.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-09-25-015D4YXVQ8F8DKB8HKJMEABVDP.2048.jpg"
 +++
 So Michale and I went on a [CHAOS](http://www.boulderchaos.org) hut backpacking trip this weekend. There were eight of us altogether and we carpooled from Boulder/Golden out I-70 to a trailhead near Lenado, CO, about 8 miles from Aspen. The hike was a bit over seven miles each way and elevation gain was around 2300 feet I think to the hut at 11,300 or so. We had never done a hut trip and didn't have the big overnight packs, so we borrowed a set from Bill and Leslie.
 

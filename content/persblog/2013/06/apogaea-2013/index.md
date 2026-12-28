@@ -2,6 +2,8 @@
   transparent = true
 title = "Apogaea 2013"
 date = 2013-06-16T02:04:55.777Z
+[extra]
+image = "https://photos.peterlyons.com/2013/2013-06-08-017WGTTEC0VA62ZWSDMVPVEPWM.2048.jpg"
 +++
 Last week was the Apogaea Festival, Colorado's regional Burning Man event. I spent a lot of the previous two months working on a theater/circus adaptation of the [12 Dancing Princesses](http://en.wikipedia.org/wiki/The_Twelve_Dancing_Princesses) fairy tale with my friend Gala. Since it has a cast of 15, it's kind of a big production. Gala also had 21 minutes worth of recorded music plus several scenes of dialog, which was a lot of material (and much too long, but that's how it went down). The festival opened on Wednesday June 5th. I slept in that morning as there was no real reason to get their early. I was looking forward to the drive and enjoying listening to music, but I realized in my constant battle to avoid filling my crappy phone's small internal storage, I had wiped my rdio data and deleted all my synced music. So my trusty MP3 CDs had to suffice. My tiny car made it through the mountains and up the dirt road to the festival.
 

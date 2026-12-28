@@ -2,6 +2,8 @@
   transparent = true
 title = "Aerials, M4, Halloween Blitz"
 date = 2011-10-31T09:27:48.000Z
+[extra]
+image = "https://photos.peterlyons.com/2011/2011-10-29-016D7T8YDRCXCPY9H60ZRGDZ6D.2048.jpg"
 +++
 Things have been going full steam ahead for the past two weeks.  Aerial Fabric classes are progressing nicely and I'm learning to do some easy tricks.  There's a low student/teacher ratio so I'm getting a lot of attention and time on the fabric.  The last open workout I worked a lot on my "Christ Hang" and "Crucifix" poses as well as the egg beater wrap.
 

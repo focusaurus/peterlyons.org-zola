@@ -2,6 +2,8 @@
   transparent = true
 title = "Honk!Tx"
 date = 2013-03-28T03:02:37.979Z
+[extra]
+image = "https://photos.peterlyons.com/2013/2013-03-22-017P7RJ6P0ZJRKTM73R8E1Z37V.2048.jpg"
 +++
 Last Wednesday I flew out to Austin, Texas for [Honk!Tx](http://honktx.org), a festival of community street bands. Shaun from Gora Gora was on my flight and several other honkers toting instruments and megaphones were making connections in Denver and on our same flight. My accommodations for the night were at a hostel in Austin, and a friendly man with a British accent at the airport information desk warned me sternly that it was in an unsafe neighborhood and be careful walking the several blocks from the bus stop to the hostel. Shaun and I took the $1 Capital Metro bus together, and I got off near the hostel. The neighborhood looked mostly fine to me if a bit pedestrian unfriendly. I picked up some hairspray since there happened to be a Walgreens right there. I didn't end up using it since most of my transportation was by bike and I was wearing a mohawk-incompatible helmet.
 

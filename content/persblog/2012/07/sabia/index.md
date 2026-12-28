@@ -2,6 +2,8 @@
   transparent = true
 title = "Sabia"
 date = 2012-07-09T02:05:07.788Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-07-04-01718WSEP0SFYGN4PMDRX811BE.2048.jpg"
 +++
 Wow, hard to believe it's been more than three weeks since my last post. The rest of June was I think also enjoyable and pleasant despite the oppressive heat and the fact that the state of Colorado set itself on fire in numerous locations. The week of the 18th on Wednesday Jas, Andrea, and I got together to rehearse in the evening. Andrea and I played some Klezmer duets on clarinet. I hadn't played my clarinet in ages. I was sounding pretty terrible but it will probably improve if I get back into it.
 

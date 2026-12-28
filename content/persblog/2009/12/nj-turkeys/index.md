@@ -2,6 +2,8 @@
   transparent = true
 title = "NJ Turkeys"
 date = 2009-12-02T09:08:57.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-11-21-014MBF0EH070YVRFHVXHYFHD8S.2048.jpg"
 +++
 Band Thanksgiving on Saturday was a blast. I hung out with Marc in the afternoon as he made his final preparations. I was impressed since he had all of the cooking done well in advance, so he had plenty of time to just relax with a G&T and wait for the guests to arrive. Mrs. Mare would be proud. He cooked two turkeys and all the fixings. It was great to see all my old band buddies again and hang with their wives and young children. After the feast, the three girls ages three and seven put on a dance show for us consisting of a few rehearsed moves and lots of improvisation with audience encouragement. As would be expected, there was a fire going strong outside on the patio so we sat around and talked well into the night.
 

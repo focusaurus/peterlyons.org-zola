@@ -2,6 +2,8 @@
   transparent = true
 title = "Edzilla!"
 date = 2008-02-20T12:09:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-02-16-0130HF0QJ86TSSX4DMWHE20XT6.2048.jpg"
 +++
 Park City has been fun so far.  The house is really nice so I've enjoyed working here. Since this was another great [craigslist](http://www.craigslist.org) find I was reflecting on how many great apartments and friends I have found through craigslist, and it's pretty impressive.  I've found my 15th street apartment, my 8th Avenue apartment, my Hoboken apartment, plus Santa Fe, Boulder, Park City, and Boise houses (so far).  I sold about six pieces of furniture. I met Marcia, Pat, and Jamie, three of my NYC friends, and it's how I found Confunktion Junction and met all those guys. Craig Newmark is just an awesome dude.
 

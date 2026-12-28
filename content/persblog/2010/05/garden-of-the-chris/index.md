@@ -2,6 +2,8 @@
   transparent = true
 title = "Garden of the Chris"
 date = 2010-05-31T08:43:13.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-05-24-01535HGCC0VGTMVQ1NMTJ3RJBK.2048.jpg"
 +++
 [Chris](http://christopherbrellochs.com) and Tina came out for a Colorado vacation visit! They arrived last Saturday in the morning. Michale and I took them to [The Huckleberry](http://www.thehuckleberry.com/) for lunch. Then we took a nap since their flight was stoopid early. We went in to Boulder and strolled around the Pearl St Mall. There were some good street performers out that day.
 

@@ -2,6 +2,8 @@
   transparent = true
 title = "Vermont Lyons Reunion"
 date = 2010-08-07T07:29:33.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-07-30-0158HKKRAGGR70SFR0YPCW0TRC.2048.jpg"
 +++
 I went out to Vermont for a little Lyons family reunion. The Ireland contingent was there which was a special treat. We had nice weather and lots of great meals. It was a pretty chill schedule. I did a small hike with Deed and Dad and we poked around the Bookstock festival in town and played some mini golf. We also drove into New Hampshire for a reunion of my father's cousins at Joyce and George's great lake house. My 92-year-old Great Uncle Chick was there and it's always fun to see him. Matt and I did some kayaking around the lake and Joyce took folks out on her pontoon boat. Sadly the second group got stuck with engine trouble in the pontoon boat and had to be towed back to the dock. After they were gone far too long, Joan went out in a kayak in search of them. Joyce also took us out to the barn to see her two horses Spirit and Bo, and Caoimhe road a horse for the first time ever.
 

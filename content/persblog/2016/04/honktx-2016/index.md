@@ -2,6 +2,8 @@
   transparent = true
 title = "HonkTx 2016"
 date = 2016-04-10T04:41:43.982Z
+[extra]
+image = "https://photos.peterlyons.com/2016/2016-03-31-01AF7H74W0FF96BFRYSR2QX8XY.2048.jpg"
 +++
 Gora Gora went down to Austin, Texas for the Honk!Tx community street band festival. I worked Wednesday morning then headed over to Stephen's house to load up his Westfalia van "The Pelican" and head in to Denver to pick up Adam, Bre, and Roxie at Bre's new apartment. It was cold and as we were loading stuff at Bre's it started snowing. We loaded up the sousaphone, bass drum, some camping gear, and drove into the storm. We got out of the storm within an hour or two though.
 

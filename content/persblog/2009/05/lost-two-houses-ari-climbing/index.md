@@ -2,6 +2,8 @@
   transparent = true
 title = "Lost two houses, Ari, climbing"
 date = 2009-05-10T08:11:11.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-05-09-0144JFBN2R4RZ0FY1AX176X63T.2048.jpg"
 +++
 I've been having lots of fun in the past few days. On Thursday the local Brazilian percussion Batteria performed on Pearl St. It was fun to watch and hear. Friday Andrew and I went to hear the great [Ari Hoenig](http://www.arihoenig.com/) play drums at Dazzle in Denver. He's got a very unique sound and you can instantly see why he is a bandleader on the drum set.
 

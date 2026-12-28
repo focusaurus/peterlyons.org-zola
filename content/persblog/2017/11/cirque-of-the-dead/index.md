@@ -2,6 +2,8 @@
   transparent = true
 title = "Cirque of the Dead"
 date = 2017-11-01T22:40:44.925Z
+[extra]
+image = "https://photos.peterlyons.com/2017/2017-10-28-01BXJ5QBNRKVZT9QFN48BR6WW9.2048.jpg"
 +++
 So last Wednesday I got my affairs in order for an extended absence from Boulder and flew to Columbus, OH for the Rust Belt Rust conference. I stayed in a nice high-rise apartment via AirBnb. The conference was small but overall very good. Thursday happy hour was sponsored by Facebook. Saturday I grabbed breakfast then the strongly-recommended Jenni's Ice Cream before heading to the airport to fly to Boston.
 

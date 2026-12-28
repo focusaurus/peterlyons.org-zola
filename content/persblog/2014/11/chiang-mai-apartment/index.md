@@ -2,6 +2,8 @@
   transparent = true
 title = "Chiang Mai Apartment"
 date = 2014-11-14T06:32:59.210Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-11-09-0196A5G890ZWQGWN70Y12GZS4H.2048.jpg"
 +++
 Sunday morning Shannon went out for a run and I slept in then went out to scout for our new apartment building. We had to meet the owner according to some pretty vague (near the Shell gas station past the mall) kind of directions with no exact address, so I wondered around until I found a building I suspected was the one as well as the intersection I suspected for the meeting point. When Shannon got back we checked out of the hotel and just walked our bags to the meeting spot because it was essentially just across Huay Kaew Road and it would have been more difficult to actually get there by car so we just figured it was not as far as some trips inside an airport and lugged our stuff over there.
 

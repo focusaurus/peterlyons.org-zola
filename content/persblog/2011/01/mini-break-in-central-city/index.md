@@ -2,6 +2,8 @@
   transparent = true
 title = "Mini-break in Central City"
 date = 2011-01-10T04:22:19.000Z
+[extra]
+image = "https://photos.peterlyons.com/2011/2011-01-08-015NJG1PRRM5W498TJ6EVQ2R01.2048.jpg"
 +++
 Michale and I did a spontaneous little weekend getaway this weekend. Friday morning we were planning to go up to Idaho Springs to soak in some hot springs. We booked a spa (non-refundable) but shortly thereafter Michale did some more reading of reviews and decided it was probably not going to be good. So we ended up having to go up there, take a little tour, and then decline our stay so we could get our money back. We then headed up to Central City, a little gambling town in the mountains, for our plan B spot at the Fortune Valley Hotel and Casino. The Excite travel folks told Michale it would A) have a jetted tub in the room and B) be in a separate building from the casino and C) have a mountain view, all of which turned out to be false. But anyway we made the best of it and had fun people watching the folks on oxygen tanks playing the slots.
 

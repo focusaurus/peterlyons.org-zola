@@ -2,6 +2,8 @@
   transparent = true
 title = "San Francisco getting started"
 date = 2012-01-23T05:44:26.462Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-01-23-016M5ZZ4K88SX8B7MP81JWT9D3.2048.jpg"
 +++
 I flew out to San Francisco today. It's mostly a business trip for the Node Summit conference, but I have a few days before and after for fun. San Francisco is one of my favorite cities to visit, partly because I have some friends and family here. I have finally figured out the RTD situation in Louisville and have a good airport thing happening. I can park at the park-n-ride in Louisville for $1 per day and take the bus express to DIA for $13 one way. When you factor in the time saved parking, it's actually faster. The only glitch can be the schedule for the return trip, which is only one per hour, can be crowded (important to get on at the **west** terminal or risk your seat), and they don't run late hours.
 

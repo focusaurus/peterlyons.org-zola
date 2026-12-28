@@ -2,6 +2,8 @@
   transparent = true
 title = "Burning Man 2011: Rites of Passage"
 date = 2011-09-07T22:50:08.000Z
+[extra]
+image = "https://photos.peterlyons.com/2011/2011-09-01-0168KBNR5GB91NDRB248APCKBY.2048.jpg"
 +++
 So Burning Man this year was characterized by tough days and fun nights.
 Before I write my compulsory chronological narrative, let me start with a few

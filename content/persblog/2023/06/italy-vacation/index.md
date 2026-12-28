@@ -2,6 +2,8 @@
   transparent = true
 title = "Italy Vacation"
 date = 2023-06-17T12:44:11Z
+[extra]
+image = "https://photos.peterlyons.com/2023/2023-06-12-01H2QFEJHGX5PSMKAX9BS5ET3V.2048.jpg"
 +++
 
 I returned from my work trip to Mexico City late Thursday night. I had just one night at home and one morning to pack for Italy. We left to drive from Malone to the Montreal airport early Friday afternoon. We had a direct flight from Montreal to Rome which was nice. It was quite bumpy in the middle though and Stella got scared.

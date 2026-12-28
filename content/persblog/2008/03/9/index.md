@@ -2,6 +2,8 @@
   transparent = true
 title = "9\""
 date = 2008-03-03T10:30:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-03-02-0131QYTZBG27RT2E5ZD80HBVBM.2048.jpg"
 +++
 So I had some great plans for yesterday in Salt Lake but the snow started coming down earlier than expected so I was trapped here in Park City.  But I did get a chance to catch up with both Thorp and Jamie Sue, which was great. I did venture out to the nearby theater for There Will Be Blood, which was worth the risk.  The weather report said three inches, but we ended up getting more like six in town and nine on the mountains.  This of course necessitated skiing today.  I skied The Canyons since it is close by.  I wanted to perhaps go to Snow Bird but I thought maybe the roads would not be clear enough for the green machine.  I later found out that they closed the road to Alta/Snowbird and the Cottonwood resorts due to avalanche danger, so I made the right choice anyway.
 

@@ -2,6 +2,8 @@
   transparent = true
 title = "Family Reunion"
 date = 2012-08-11T19:11:01.332Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-08-06-0173YEN4X0ADSQA5ZP56CREJV7.2048.jpg"
 +++
 {{ <plopalbum path="album-01.pa.json" /> }}
 

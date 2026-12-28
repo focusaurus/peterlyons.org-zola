@@ -2,6 +2,8 @@
   transparent = true
 title = "Flaming Vegan Doughnuts!"
 date = 2008-06-03T11:35:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-05-30-0138XSY6D0D7D4MF66W3Z0BY7P.2048.jpg"
 +++
 OK, I've been traveling around and having various adventures for a while since I've had time to post. A couple Fridays ago I packed up shop in Bend and headed to Portland. I met up with Bernie, Wyatt, and Charles for some video games at Ground Kontrol followed by some Sushi. Then the next morning I flew back to New Jersey for Alex's wedding. I hung out with Chris Saturday and we had some fantastic Moroccan food in Manhattan followed by a trip to Jack Dempsey's pub to watch some UFC with a bunch of Marines and a bunch of drunken Irishmen. Sunday we trekked out to Long Island for Alex's wedding, which was a good time.
 

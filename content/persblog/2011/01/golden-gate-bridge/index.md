@@ -2,6 +2,8 @@
   transparent = true
 title = "Golden Gate Bridge"
 date = 2011-01-24T14:46:18.000Z
+[extra]
+image = "https://photos.peterlyons.com/2011/2011-01-23-015PSSCBJ0GSHEEF3ED07FGXHA.2048.jpg"
 +++
 I had a really super Sunday in San Francisco today. I started the morning with climbing at Mission Cliffs with Rebecca. I'm definitely at or close to my peak abilities despite my three-month hiatus, so that's good. It was a fun session and I got to climb a fun and challenging 5.11a route with a big overhang. After climbing I made plans to meet my cousin Ed and bike over the Golden Gate bridge down into Sausalito. I went to my first airbnb room, packed all my stuff up and headed out. However, I had both a fairly heavy backpack with my computer gear and a full roll-aboard suitcase. So I ended up carrying the rollaboard with the handles over my shoulders like backpack straps and clipping the computer backpack to that with my climbing carabiner. With that arrangement I was able to ride my loaner bike to airbnb apartment number 2\. More on that later. Anyway, I then rode a route called ["The Wiggle"](http://en.wikipedia.org/wiki/The_Wiggle) from The Mission into The Haight and met up with Ed. We stopped briefly at Lindy in the Park and then made the ride over the bridge. The weather was gorgeous - sunny and warm. In Sausalito we had a bite to eat and wondered around a bit, and then took the ferry back to San Francisco. It was a really nice afternoon ride.
 

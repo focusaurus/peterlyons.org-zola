@@ -2,6 +2,8 @@
   transparent = true
 title = "March Fourth"
 date = 2012-08-17T07:11:45.320Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-08-16-0174RP70X81ADFNPAZE83R5Y7K.2048.jpg"
 +++
 {{ <plopalbum path="album-01.pa.json" /> }}
 

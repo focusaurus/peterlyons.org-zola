@@ -2,6 +2,8 @@
   transparent = true
 title = "Europe Trip"
 date = 2018-09-30T02:50:00.655Z
+[extra]
+image = "https://photos.peterlyons.com/2018/2018-07-10-01CJ2WG6H8RJ1K7F82RG0J23AS.2048.jpg"
 +++
 ## Pardon the Delay
 

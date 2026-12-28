@@ -2,6 +2,8 @@
   transparent = true
 title = "Pizzi invasion"
 date = 2010-03-31T08:38:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-03-27-014YFWKV5RZVM4HQH7WR09AVMX.2048.jpg"
 +++
 Lots of good stuff happened in March. For the middle two weeks it was full steam ahead at work and the gym. I did the Group Fitness Level 2 "Cry in the Dojo" classes with Chris Wall at BRC every Tuesday this month. They are intense! There are 12 participants and 12 mats with a different exercise at each mat. Everyone wears a heart rate monitor that is hooked up to a projector with a grid of color coded rectangles, one per person. You can see everyone's heart rate, the goal being to exceed 91% of your maximum heart rate and get your rectangle to turn red. It's high intensity and timed. You do each exercise for 20 seconds then you have 10 seconds to move to the next station and start the next one. So far I don't think I've gotten higher than 87% of my 208 max heart rate. It's not as traumatic anymore but in the beginning when class was over I didn't want to interact with anyone for a solid 40 minutes or so.
 

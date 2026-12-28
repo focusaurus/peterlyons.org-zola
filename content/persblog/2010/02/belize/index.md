@@ -2,6 +2,8 @@
   transparent = true
 title = "Belize"
 date = 2010-02-25T11:17:12.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-02-20-014VNHDYX8NX9NRE1CC2KE6R0A.2048.jpg"
 +++
 I took Michale on a vacation to [Belize](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=san+pedro,+belize&sll=17.914716,-87.95517&sspn=1.190387,2.073669&ie=UTF8&hq=&hnear=San+Pedro,+Belize&ll=17.895114,-87.978516&spn=9.514248,16.589355&t=h&z=7)! Belize was on my list of places to go for good scuba diving, and Michale wanted to go some place warm. It's a very easy trip: 6 hours of plane rides, English speaking, US Dollars accepted. We arrived Wednesday late afternoon in the Belize City international airport, and took a tiny Cessna puddle jumper to Ambergris Caye, the island where San Pedro is. It was the smallest plane (maybe 12 passengers max) either of us had taken. We stopped briefly on Caye Caulker to drop off one passenger and the rest of us stayed on for Ambergris. We got the island flavor right away with the baggage claim being a small section of grass delimited with wooden posts and a chain painted white. One of the handful of airport staff asked us where we were going and called them to arrange our taxi to our condo development. Lelo our taxi driver took us there, narrowly missing people, dogs, and structures the whole way, with that frightening but amazing precision that taxi drivers always have. He was the first to introduce us to the island slogan "No shoes. No shirt. No problem", which he repeated numerous times.
 

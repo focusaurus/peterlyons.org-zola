@@ -2,6 +2,8 @@
   transparent = true
 title = "Kinky over beautiful"
 date = 2009-08-10T11:38:53.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-08-02-014BE8KPWG2PBGTQ2SMC1RDTJ5.2048.jpg"
 +++
 This past week at work was fun and exciting. I got to see a lot of old coworkers that I haven't seen in over a year. I also finally met in person some people I have been working with for almost a year as well. There were lots of fun and yummy lunches and dinners. Monday I went for a jog with Bernie and Matt at [Baylands Park](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=baylands+park,+sunnyvale,+ca&sll=40.010492,-105.276843&sspn=0.472277,1.051254&ie=UTF8&ll=37.402551,-122.018538&spn=0.061228,0.131407&z=14&iwloc=B) in Sunnyvale. They call it a park, but where we ran was really just dikes surrounding reservoirs next to a water treatment plant. It was without a doubt the least appealing place I have gone jogging. The air was stagnant and reeked of numerous nauseating stenches. There were tons of flies in the air. At points I needed to cover my mouth with my hat to filter them out. Even so I'm sure I inadvertently swallowed at least a dozen flies. I still haven't received a satisfactory explanation as to why Bernie chose that spot other than they always used to run there. Tuesday I went climbing with Tedo and now I can pretty much keep up with him, which isn't saying much, but I've made clear progress. Wednesday night we had a reunion of four early Opsware black belt consultants and it was fun to be all together again and catch up. Thursday there was a reunion of old Loud Cloud and Opsware folk (many of whom had already left by the time I joined) at Blue Chalk in Palo Alto, which was also a good time. Memorable quotes included the following:
 

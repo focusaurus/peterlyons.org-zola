@@ -2,6 +2,8 @@
   transparent = true
 title = "Bouncing Birthday"
 date = 2012-09-23T22:40:08.016Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-09-20-0177JYE5XRTCMMVPAMCSC8Y2ZK.2048.jpg"
 +++
 OK, let's catch up on the last three weeks. I did a little busking on Pearl St with my bari to try to promote our [Earthdance Boulder](http://earthdanceboulder.org/) gig. It was fun, but probably had zero impact on ticket sales. I got a request for the Pink Panther Theme and had to pose for a photo with a bunch of CU girls.
 

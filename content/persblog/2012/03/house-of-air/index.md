@@ -2,6 +2,8 @@
   transparent = true
 title = "House of Air"
 date = 2012-03-08T05:14:26.673Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-03-04-016QEQ80KGRDP3CGEB5P8K9FM4.2048.jpg"
 +++
 Last week I was out in California for an all-hands meeting at the headquarters of my new company. I flew out Monday night and was on the same flight as two others in my company who were making connections in Denver. After sharing a cab and checking in to the hotel, I stopped at the CVS down the block to get the Schwarzkopf "göt2b glued" hairspray which is essential for a properly righteous Mohawk.
 

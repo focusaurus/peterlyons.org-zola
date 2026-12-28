@@ -2,6 +2,8 @@
   transparent = true
 title = "Fruita MTB Trip 3"
 date = 2014-05-21T13:43:32.168Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-05-09-018QGTSHT0BKA3AKPKFGP4XK73.2048.jpg"
 +++
 The Weekend of May 9th I went on a CHAOS mountain biking trip out to Fruita, CO. This is my third time riding out there. We left Friday morning and were on the trails at 18 Road by 4pm. Those of some of my favorite trails, especially Joe's Rim. We rode 3 short loops then drove into the Colorado National Monument to set up camp. We were camped at a beautiful spot steps away from a sheer cliif with a great view of the monument, which for those unfamiliar with it is essentially similar to The Grand Canyon, and quite spectacular.
 

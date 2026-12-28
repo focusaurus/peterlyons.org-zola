@@ -2,6 +2,8 @@
   transparent = true
 title = "Thanksgiving Catch-up Post"
 date = 2017-12-19T21:32:36.960Z
+[extra]
+image = "https://photos.peterlyons.com/2017/2017-12-03-01C0E9TD98EBT2KM9E2YRRZ319.2048.jpg"
 +++
 Here's a blast post of what I can remember from the last month or so, which has been busy with lots of good stuff.
 

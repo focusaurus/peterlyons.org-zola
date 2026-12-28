@@ -2,6 +2,8 @@
   transparent = true
 title = "Eigenharp arrival and recent recreation"
 date = 2010-07-21T20:31:42.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-07-15-0157BPPHVRFRKNVTEDWD906JV8.2048.jpg"
 +++
 OK, so it's been three weeks or so since I posted. Over July 4th weekend we had a nice dinner at the Pizzis with some of Elise's soccer friends who were fun. The following Tuesday was a great [Boulder Denver New Tech Meetup](http://www.bdnewtech.com/). They had a whole bunch of local non-profit groups present for two minutes about what they do and what technology problems they have. Then they spread out to different classrooms and the tech community went and helped them out. It was a really great event. I hooked up with [Boulder Community Computers](http://www.bococo.org) and have been volunteering there a little bit in the past few weeks.
 

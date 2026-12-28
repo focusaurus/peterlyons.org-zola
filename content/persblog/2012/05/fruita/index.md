@@ -2,6 +2,8 @@
   transparent = true
 title = "Fruita Trip"
 date = 2012-05-06T14:52:00.607Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-04-21-016VABJB0RW189D8F85196MCTS.2048.jpg"
 +++
 It's been a while since I posted, actually it seems I skipped the entire month of April, which I guess explains why this post grow to nearly 3000 words just clicking off events. I think I'll go in reverse chronological order this time since that's easier for me. Things have been very busy for the past several weeks and I've had very little unstructured time. It started to take it's poll on my this week and for the middle of the week I was feeling a bit down. A few weeks back I blocked off this weekend in my calendar for a big spring cleaning project and battery recharging, which I really needed by the time it rolled around. I started the spring cleaning on Friday and tackled my closet, the bookshelves downstairs, and the office. Then I biked to King Soopers and got some beef and vegetable kabobs to grill for dinner. I rounded out the night with half an episode of "Sherlock" and some popcorn topped with random seasonings from my spice rack.
 

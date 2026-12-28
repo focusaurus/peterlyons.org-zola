@@ -2,6 +2,8 @@
   transparent = true
 title = "Chinatown Food Tour"
 date = 2014-10-26T00:32:34.451Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-10-25-01953EW2VG8E847KZJGQBN3VFD.2048.jpg"
 +++
 Yesterday we awoke early due to jet lag and futz around the hotel until daybreak. We tried getting Shannon's iPhone online which involved cutting a microsim card down to nanosim size but it seems since the iPhone is under contract with AT&T they won't unlock it, so Shannon will need to buy a cheap cell phone.
 

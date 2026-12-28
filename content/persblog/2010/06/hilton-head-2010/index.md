@@ -2,6 +2,8 @@
   transparent = true
 title = "Hilton Head 2010"
 date = 2010-06-19T09:07:13.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-06-18-01554H0HAGG756XGWAMKDK10GG.2048.jpg"
 +++
 Last Friday night I went to the Ogden Theatre in Denver for an [Imogen Heap](http://imogenheap.com) show with Erica, a new friend. Imogen was singing in full force and it was a really great show with a nice long set list. Her band sounded really good as well, particularly the drummer. She did an improvised song for a local charity, and audience-participation renditions of Just For Now and Hide and Seek. We got soaked in thick rain going back to the car, but it was overall really fun.
 

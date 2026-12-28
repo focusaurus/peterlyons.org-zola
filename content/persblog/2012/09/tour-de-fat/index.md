@@ -2,6 +2,8 @@
   transparent = true
 title = "Tour de Fat"
 date = 2012-09-02T21:34:51.261Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-09-01-01760ZX2GGQ59JZWPYFKQJ4BP0.2048.jpg"
 +++
 As I was heading out of aerials workout at CATS on Thursday, Jasmine wanted to make plans to get together soon. "Tomorrow night!", I exclaimed, fists overhead. "No, that's the going away party for Nathan." "Saturday night!". "OK." And so it was arranged. However, on Friday I caught word that Saturday was the annual New Belgium Brewery [Tour de Fat](http://www.newbelgium.com/events/tour-de-fat.aspx) festival. I had never been but it seemed like a damned-fun time. Jasmine was down, so that became our last-minute plan. I asked her if she could whip up some last minute costumes, knowing full well this is the kind of thing one can expect from Jasmine.
 

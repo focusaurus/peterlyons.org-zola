@@ -2,6 +2,8 @@
   transparent = true
 title = "Five Peace Band, aps101, and Banjo Billy"
 date = 2009-03-31T09:08:32.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-01-22-013VYJ9YWG98MYF3HT26GHASY3.2048.jpg"
 +++
 So I have one more reason to feel like a legitimate Colorodan. I now own three separate helmets (bike, ski, climb). I took the Learn to Lead climbing class at BRC a few weeks back, so I'm working on the lead climbing and belaying stuff now. I did two days of Spring skiing. Two weekends ago it was pretty awful conditions so I came back early. This past Saturday there was a lot of snowfall during the week so conditions were very nice, especially after the sun had softened up the snow a bit. I got my first negative answer to my normal "are you OK?" query when I see someone sprawled out on the slopes. I saw a woman heading down a mogul run and doing fine, she left my field of vision, and when she came back in she had lost a ski and was on the ground. So I brought her her ski and asked if she was OK, but she was not. She had dislocated her shoulder so I asked another person to ski down to the lift and get ski patrol while I waited there with her. They arrived after not too long and took over. My next job was to find her ski partner in the lodge and let her know what happened. This was pretty tricky given how many people wear similar colored ski outfits, but I actually did find her eventually and gave her the scoop. I did one last run and then headed home to be back in Boulder in time for Elise's birthday surprise.
 

@@ -2,6 +2,8 @@
   transparent = true
 title = "Last Week in Railay"
 date = 2014-11-10T11:45:52.511Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-10-30-0195GA7ECRGGY2MBNDR65K2MYZ.2048.jpg"
 +++
 Monday after breakfast we switched to a less expensive but still quite fancy hotel in Railay on the other side of the peninsula. Shannon got one last swim in our pool at the current hotel and then we checked out and moved in to the new one. I mostly worked that day and Shannon tried the new pool. The new hotel had a small pool on the roof above the dining hall as well as another pool ground level at the back of the hotel.
 

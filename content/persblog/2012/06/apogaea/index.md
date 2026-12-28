@@ -2,6 +2,8 @@
   transparent = true
 title = "Apogaea"
 date = 2012-06-14T01:49:53.544Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-06-09-016Z93M7A8T8ZNRHEXJ2NHW5WS.2048.jpg"
 +++
 We did it! We put on a goddamn Circus at [Apogaea](http://apogaea.com/). Rewinding to the week before, I was planning to go to Crested Butte for a mountain biking trip, but the organizers canceled it at the last minute, after I had already bought food and packed the car. I was irked but ultimately I knew it was a good thing so I would have time for more Apogaea packing and Gypsy Wranglers work. I ended up biking Sourdough Trail with Lewbacca early Sunday morning.
 

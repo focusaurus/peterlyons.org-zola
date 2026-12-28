@@ -2,6 +2,8 @@
   transparent = true
 title = "Mehtober"
 date = 2012-11-05T05:14:25.507Z
+[extra]
+image = "https://photos.peterlyons.com/2002/2002-12-08-00Y7Z086G0EZSG4BXBNXVY3ETW.2048.jpg"
 +++
 Well, I felt a lot of bloggable feelings during the month of October, but decided to bunch them all up into one big blog post. I think my home-grown blog software puts too much friction on posting and I may have to make a system where I can write posts and publish them without quite so many steps.
 

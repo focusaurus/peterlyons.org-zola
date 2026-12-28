@@ -2,6 +2,8 @@
   transparent = true
 title = "Summer Catch-Up Post"
 date = 2014-10-17T13:38:45.796Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-10-10-0193XNQBVRRKJZTTW1D7PM1R8C.2048.jpg"
 +++
 So the blog has taken a back seat to the convenience of twitter and facebook for most of the summer. Here's a highlight reel of what I've been up to since getting back home after NodeConf over Independence Day weekend.
 

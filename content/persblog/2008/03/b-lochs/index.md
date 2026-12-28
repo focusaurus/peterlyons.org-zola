@@ -2,6 +2,8 @@
   transparent = true
 title = "B-lochs!"
 date = 2008-03-01T10:44:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-02-23-01313C74K8HHVWZ7Y85FF85FPE.2048.jpg"
 +++
 Last week I went rock climbing again on Wednesday, which was a lot of fun.  Thursday I went to two music performances.  First I heard classical guitarist Lily Afshar, which was really nice.  She is apparently the first woman to earn a Doctoral degree in classical guitar performance, which was surprising to me.  She ended up playing two encores, which I don't think I have seen before, which were her guitar arrangements of some Persian folk ballads.  These had some nice virtuosic touches and were quite lovely.
 

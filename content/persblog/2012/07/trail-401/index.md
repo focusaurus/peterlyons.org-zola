@@ -2,6 +2,8 @@
   transparent = true
 title = "Trail 401"
 date = 2012-07-17T02:03:19.780Z
+[extra]
+image = "https://photos.peterlyons.com/2012/2012-07-15-017262H808E2KY4SQWR01YDZRM.2048.jpg"
 +++
 Last week on Monday and Tuesday I spent some quality time on the phone with members of The Afronauts helping us get through our current hump. We had a pretty good rehearsal Tuesday night. Wednesday night Andrea and I did a road bike ride north up 75th St, east on Lookout Rd past Lafayette and out into Erie. It was 31 miles round trip and took us around 3 hours. It was a new high score in daily road miles for both of us. She's doing a week-long road race across the state of Iowa next week, so this was some good training for that. We had beautiful views all up and down the front range with the sun just dipping behind the mountains.
 

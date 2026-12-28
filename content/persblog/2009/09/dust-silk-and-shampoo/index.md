@@ -2,6 +2,8 @@
   transparent = true
 title = "Dust, Silk, and Shampoo"
 date = 2009-09-10T10:50:51.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-09-01-014DTRDZ80NBC48PJS6D3RQKF7.2048.jpg"
 +++
 Well, Burning Man 2009 was even better than last year, thanks primarily to finding a really great camp. Here's the account.
 

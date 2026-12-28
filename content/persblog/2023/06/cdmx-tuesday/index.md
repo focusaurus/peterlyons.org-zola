@@ -2,6 +2,8 @@
   transparent = true
 title = "CDMX Tuesday"
 date = 2023-06-08T15:22:41Z
+[extra]
+image = "https://photos.peterlyons.com/2023/2023-06-06-01H28YH7B8CT5K6RXKKE2Z0WJ5.2048.jpg"
 +++
 
 I brought my wet shoes up to the roof terrace of WeWork and managed to say something like "mis zappatos. La lluvia. El sol." to the maintenance staff lady in hopes that it would be OK for me to leave them in the sun most of the day. It worked out fine and they were dry by mid afternoon.

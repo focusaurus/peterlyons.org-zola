@@ -2,6 +2,8 @@
   transparent = true
 title = "Brooklyn"
 date = 2017-11-13T04:33:46.592Z
+[extra]
+image = "https://photos.peterlyons.com/2017/2017-10-30-01BXPYPH602F8MYYPXJKEZ9DF5.2048.jpg"
 +++
 So I've finished my first week at Recurse Center. It's been great so far, but I've been working a lot more intensely than I'm accustomed to and it's made me tired. I got to rest up today though and am feeling good about diving back in tomorrow. It's been fun exploring Park Slope around my sublet and SoHo around Recurse Center. I walked past a queue of entrepreneurs waiting to get into AWS Loft. I had my first NYC bagel and brooklyn pizza. Someone brought in Cronuts and I got to eat half a cronut without waiting in line for four hours. I made my first cup of coffee in a chemex (don't like it, cools off too much). I saw the NYC marathon and an early morning fleet of NYPD tow trucks heading out to a day's work of towing.
 

@@ -2,6 +2,8 @@
   transparent = true
 title = "CDMX Saturday"
 date = 2023-06-04T14:59:30Z
+[extra]
+image = "https://photos.peterlyons.com/2023/2023-06-03-01H20WJRRRNXZ8SA80DFJFSS6F.2048.jpg"
 +++
 
 I am on a work trip to Mexico City. One thing we've learned about Malone's proximity to Montréal is that there seem to be (n=2 so far) many affordable non-stop flights to international destinations. Departure times have been good, too. The drive to get to YUL is a bit tricky, but Stella was able to do it on the first attempt with no wrong turns. The airport itself feels very easy to get from departures curb to the international zone. Very nice!

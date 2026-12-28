@@ -2,6 +2,8 @@
   transparent = true
 title = "PDX 2009"
 date = 2009-04-08T11:57:49.000Z
+[extra]
+image = "https://photos.peterlyons.com/2009/2009-04-06-0141YRHWD01C8RCS0CVH91W380.2048.jpg"
 +++
 Saturday we drove through Idaho to Boise. We stopped and met up with a friend I had made when I lived in Boise last Spring. We had a nice dinner in downtown Boise. We were considering motoring on a bit further, but we were both pretty sleepy by then so we grabbed a motel for the night and headed on in the morning. Sunday we ate breakfast in Baker City, Oregon and then drove along the Columbia River Gorge to Portland, arriving about 3:00 pm.
 

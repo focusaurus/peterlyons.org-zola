@@ -2,6 +2,8 @@
   transparent = true
 title = "Drawers of Struggle"
 date = 2020-07-03T00:49:30Z
+[extra]
+image = "https://photos.peterlyons.com/2020/2020-06-28-01EBXHBDX08264F3QPV8AFJ14Y.2048.jpg"
 +++
 It all started with this video in which Josh Wright makes a cool cabinet that holds 16 tiny box-jointed drawers all from a single 2x6.
 

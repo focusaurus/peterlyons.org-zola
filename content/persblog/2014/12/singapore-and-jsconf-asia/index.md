@@ -2,6 +2,8 @@
   transparent = true
 title = "Singapore and JSConf Asia"
 date = 2014-12-17T02:58:45.884Z
+[extra]
+image = "https://photos.peterlyons.com/2014/2014-11-21-01979Y1WGR88XVNWT4AV6P1HTP.2048.jpg"
 +++
 OK this is a bit of a back-dated catch-up post to finish up the SE Asia trip.
 

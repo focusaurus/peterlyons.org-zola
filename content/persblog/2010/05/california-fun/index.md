@@ -2,6 +2,8 @@
   transparent = true
 title = "California fun"
 date = 2010-05-09T04:06:49.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-05-01-01519MSV9GK9A1K3J4MMDZMNTE.2048.jpg"
 +++
 Had a really fun extended trip to California. It was a work trip but I tacked on both the weekend before and after to hang out in San Francisco. I flew out early on Saturday morning (April 24), grabbed my rental car, and met up with Pat to hang out. It was a very groovy and enjoyable experience as I was in a very much "take it as it comes" kind of mood and just enjoying the novelty of San Francisco. Throughout the day, Pat would suggest something and I would say "absolutely, that sounds perfect". We got Salvadorian lunch, looked at a funny pawn shop, took a nap, rode the bus to the Apple Store and played with all the latest gear, and went over to Japantown for some yummy sushi. After sushi we walked around a bit and saw a funny scene. A pair of drunken college goofballs were stumbling their way across a big overpass and got engaged in a conversation with the group of homeless people under the overpass. This ended with the goofball dropping a small bottle of booze down to the the homeless folks, who then broke out into a rendition of "The Lion Sleeps Tonight" and were clearly delighted. It was pretty funny.
 

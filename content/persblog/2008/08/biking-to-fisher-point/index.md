@@ -2,6 +2,8 @@
   transparent = true
 title = "Biking to Fisher Point"
 date = 2008-08-10T12:10:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-08-09-013EM52XT0GEYQKFGH3HT43YDH.2048.jpg"
 +++
 Today I had a fantastic mountain bike excursion. I drove down Lone Tree Road as described in my guide book and hunted around for the right place to park, which I eventually found with some directions. I parked in a small lot next to the Flagstaff Urban Trails System trail. There was one other car in the lot. A young woman was sitting in her red truck with her bike on the rack. I was hoping she would get out and be able to help me find the trail I was looking for, but she just stayed in her truck. I figured she was meeting someone there or waiting for the weather to clear up as it was cloudy and threatening thunderstorms. I took off on my bike and eventually found my way onto one of the FUTS trails that I thought I could take around to the Fisher Point trailhead. As I cruised around it started to rain, as it does pretty much every afternoon here during the July/August monsoon season, so I took shelter under the I-40 overpass, queued up Mahler Symphony No. 2 and waited it out. It cleared up pretty quickly and I continued on in the trails that were now wet, muddy, slick, and dotted with puddles.
 

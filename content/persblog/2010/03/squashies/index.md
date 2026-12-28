@@ -2,6 +2,8 @@
   transparent = true
 title = "Squashies"
 date = 2010-03-06T10:36:30.000Z
+[extra]
+image = "https://photos.peterlyons.com/2010/2010-02-28-014W9YVZ10SZG1PKVAFSPRWHTT.2048.jpg"
 +++
 The Skareckis came out for a big Colorado ski trip adventure visit. They arrived on Wednesday morning and spent Wednesday through Friday exploring the area around Boulder. They hit the Butterfly Pavillion, the Louisville Rec Center featuring its big yellow water slide, and even went indoor skydiving in Lone Tree. Thursday night Marc's college friend Marissa came over and we had a big dinner with Rotisserie chicken and lots of trimmings. This was followed by an intense game of Bananagrams wherein Michale validated my prediction that she would dominate. Michale and I had to get up early on Friday so we retired around eleven and left the three of them to hang and talk until the wee hours.
 

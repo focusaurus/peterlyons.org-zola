@@ -2,6 +2,8 @@
   transparent = true
 title = "The Steamboat Trip"
 date = 2008-01-29T13:04:00.000Z
+[extra]
+image = "https://photos.peterlyons.com/2008/2008-01-27-012YXXXYH07Z595CP5WG9YJH7T.2048.jpg"
 +++
 I had an adventurous weekend this weekend.  Well, Friday wasn't adventurous, but I went to the rock climbing gym.  Saturday I packed up the car and set out to explore a few smaller towns around Boulder.  I visited Louisville first, and found it to be really very nice. The outskirts are mostly recent but not brand new housing developments.  The nice thing is that they are clearly housing development communities built by a single developer but they have stand alone houses ("detached single family dwellings" as I've learned in my home buying studies) as opposed to townhouses, which is nice.  The downtown area is small but very nice. I checked out the public library and walked through most of town and a few nearby residential blocks while catching up with Kate on the phone.  Downtown is almost all local boutiques and restaurants, which is nice.  I had lunch at Bob's specialty sandwich shop, and they have a chocolate shop as well, which is a plus.  It seems many things are only open Saturday morning, though.  Anyway, Louisville is a definite possibility.  I saw a few houses for sale and even one that was having an open house, but I couldn't muster the moxy to go in and tour it.  
 
