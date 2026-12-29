@@ -27,4 +27,6 @@ The Skareckis went over to lift nine and left me on the beginner run to try to g
 
 We got up early Wednesday morning and went straight to the airport. It was a really fun trip and some great skiing!
 
-The rest of the{{ <plopalbum path="index-72157677938375728.pa.json" /> }}.
+The rest of the photos are below:
+
+{{ <plopalbum path="index-72157677938375728.pa.json" /> }}.
